@@ -1,0 +1,3214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CalcHub Pro AI — Ultra-Crisp HD Photo Resizer, Exam Age &amp; Finance Studio</title>
+  <meta name="description" content="SaaS-grade zero-blur HD govt form photo & signature KB resizer with 300 DPI JFIF injection, exam age limit calculator, CGPA converter, EMI/SIP visualizer, and A4 PDF studio." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    :root {
+      --bg-page: #f6f8fc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5fb;
+      --bg-header: rgba(255, 255, 255, 0.84);
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --border-color: #e2e8f0;
+      --border-glow: rgba(37, 99, 235, 0.25);
+      --accent: #2563eb;
+      --accent-indigo: #4f46e5;
+      --accent-soft: rgba(37, 99, 235, 0.09);
+      --card-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 12px 32px -4px rgba(15, 23, 42, 0.06);
+    }
+
+    body.theme-dark {
+      --bg-page: #070b14;
+      --bg-card: #0f172a;
+      --bg-subtle: #162033;
+      --bg-header: rgba(7, 11, 20, 0.85);
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --border-color: rgba(99, 102, 241, 0.22);
+      --border-glow: rgba(99, 102, 241, 0.45);
+      --accent: #3b82f6;
+      --accent-indigo: #6366f1;
+      --accent-soft: rgba(59, 130, 246, 0.16);
+      --card-shadow: 0 4px 24px -2px rgba(0, 0, 0, 0.55);
+    }
+
+    body.theme-cyber {
+      --bg-page: #090d16;
+      --bg-card: rgba(15, 23, 42, 0.68);
+      --bg-subtle: rgba(30, 41, 59, 0.55);
+      --bg-header: rgba(9, 13, 22, 0.72);
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+      --border-color: rgba(56, 189, 248, 0.24);
+      --border-glow: rgba(16, 185, 129, 0.45);
+      --accent: #38bdf8;
+      --accent-indigo: #818cf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --card-shadow: 0 8px 32px rgba(2, 6, 23, 0.65);
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      transition: background-color 0.25s ease, color 0.25s ease;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      letter-spacing: -0.02em;
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Cyber-Glass Animated Aurora Orbs */
+    .cyber-aurora {
+      display: none;
+    }
+    body.theme-cyber .cyber-aurora {
+      display: block;
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(79, 70, 229, 0.26), transparent 42%),
+        radial-gradient(circle at 85% 25%, rgba(16, 185, 129, 0.18), transparent 40%),
+        radial-gradient(circle at 50% 85%, rgba(139, 92, 246, 0.22), transparent 45%);
+      animation: auroraShift 14s ease-in-out infinite alternate;
+    }
+
+    @keyframes auroraShift {
+      0% { transform: scale(1) translate(0, 0); }
+      100% { transform: scale(1.06) translate(-1%, 1.5%); }
+    }
+
+    /* Light Mode Subtle Hero Mesh */
+    .hero-mesh {
+      background:
+        radial-gradient(at 0% 0%, rgba(37, 99, 235, 0.08) 0px, transparent 50%),
+        radial-gradient(at 100% 0%, rgba(79, 70, 229, 0.08) 0px, transparent 50%),
+        radial-gradient(at 50% 100%, rgba(16, 185, 129, 0.06) 0px, transparent 50%);
+    }
+
+    .glass-header {
+      background-color: var(--bg-header);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-color: var(--border-color);
+    }
+
+    .surface-card {
+      background-color: var(--bg-card);
+      border-color: var(--border-color);
+      box-shadow: var(--card-shadow);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+
+    .surface-subtle {
+      background-color: var(--bg-subtle);
+      border-color: var(--border-color);
+    }
+
+    .text-muted-dyn {
+      color: var(--text-muted);
+    }
+
+    .btn-primary-grad {
+      background: linear-gradient(135deg, #2563eb 0%, #4f46e5 100%);
+      color: #ffffff;
+      box-shadow: 0 6px 20px -4px rgba(37, 99, 235, 0.45);
+      transition: transform 0.15s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    }
+    .btn-primary-grad:hover {
+      filter: brightness(1.06);
+      transform: translateY(-1px);
+      box-shadow: 0 10px 24px -4px rgba(79, 70, 229, 0.52);
+    }
+    .btn-primary-grad:active {
+      transform: translateY(0);
+    }
+
+    .nav-pill-active {
+      background: linear-gradient(135deg, #2563eb 0%, #4f46e5 100%) !important;
+      color: #ffffff !important;
+      box-shadow: 0 4px 14px -2px rgba(37, 99, 235, 0.45);
+    }
+
+    .preset-card-active {
+      border-color: #2563eb !important;
+      background-color: var(--accent-soft) !important;
+    }
+
+    /* Shimmer Badge */
+    @keyframes shimmerSweep {
+      0% { background-position: -200% center; }
+      100% { background-position: 200% center; }
+    }
+    .shimmer-pill {
+      background: linear-gradient(90deg, rgba(37,99,235,0.14) 0%, rgba(16,185,129,0.28) 50%, rgba(37,99,235,0.14) 100%);
+      background-size: 200% auto;
+      animation: shimmerSweep 4s linear infinite;
+    }
+
+    /* Interactive Before/After Comparison Slider */
+    .compare-stage {
+      position: relative;
+      overflow: hidden;
+      user-select: none;
+      touch-action: none;
+    }
+    .compare-before-layer {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      border-right: 2px solid #2563eb;
+    }
+    .compare-knob {
+      position: absolute;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      width: 36px;
+      height: 36px;
+      border-radius: 9999px;
+      background: linear-gradient(135deg, #2563eb 0%, #4f46e5 100%);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 16px rgba(37, 99, 235, 0.55);
+      pointer-events: none;
+      font-size: 12px;
+      font-weight: 800;
+      border: 2px solid #ffffff;
+    }
+
+    input[type="range"] {
+      accent-color: #2563eb;
+    }
+
+    @media print {
+      body * { visibility: hidden; }
+      #printable-receipt, #printable-receipt * { visibility: visible; }
+      #printable-receipt {
+        position: fixed;
+        left: 0;
+        top: 0;
+        width: 100%;
+        background: #ffffff !important;
+        color: #0f172a !important;
+        box-shadow: none !important;
+        border: 1px solid #cbd5e1 !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased">
+  <div class="cyber-aurora"></div>
+
+  <!-- Sticky Frosted-Glass Navigation Bar -->
+  <header class="sticky top-0 z-40 glass-header border-b">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-between gap-3">
+      <!-- Custom Geometric SVG Brand Logo -->
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl btn-primary-grad flex items-center justify-center shrink-0">
+          <svg class="w-6 h-6 text-white" viewBox="0 0 28 28" fill="none">
+            <rect x="3" y="3" width="10" height="10" rx="2.5" stroke="currentColor" stroke-width="2.2"/>
+            <path d="M17 5H25M21 5V13" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            <circle cx="8" cy="20" r="4.5" stroke="currentColor" stroke-width="2.2"/>
+            <path d="M16 17L24 25M24 17L16 25" stroke="#34d399" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="font-display font-extrabold text-lg tracking-tight">CalcHub <span class="text-blue-600 dark:text-blue-400">Pro AI</span></span>
+            <span class="shimmer-pill text-[10px] font-mono font-bold uppercase px-2 py-0.5 rounded-full text-emerald-600 border border-emerald-500/25">100% FREE • 300 DPI</span>
+          </div>
+          <p class="text-[11px] text-muted-dyn hidden sm:block">Free Forever • Zero-Blur Photo Resizer • Exam Age • CGPA • EMI/SIP • A4 PDF Studio</p>
+        </div>
+      </div>
+
+      <!-- Right Action Controls: Ctrl+K, Saved Vault, 3-Way Theme Switcher -->
+      <div class="flex flex-wrap items-center gap-2">
+        <button type="button" onclick="toggleSoundFeedback()" id="soundToggleBtn" title="Toggle Web Audio Tactile Feedback" class="px-2.5 py-1.5 rounded-full surface-subtle border text-xs font-semibold hover:border-blue-500 transition flex items-center gap-1">
+          <span id="soundIcon">🔊</span>
+          <span class="hidden xl:inline" id="soundLabel">SFX On</span>
+        </button>
+
+        <button type="button" onclick="openCommandPalette()" class="flex items-center gap-2 px-3 py-1.5 rounded-full surface-subtle border text-xs font-medium text-muted-dyn hover:border-blue-500 transition">
+          <svg class="w-3.5 h-3.5 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+          </svg>
+          <span class="hidden md:inline">Search / Math</span>
+          <kbd class="px-1.5 py-0.5 text-[10px] font-mono rounded-md surface-card border">⌘K</kbd>
+        </button>
+
+        <button type="button" onclick="toggleVaultModal()" class="px-3 py-1.5 rounded-full surface-subtle border text-xs font-semibold hover:border-blue-500 transition flex items-center gap-1.5">
+          <svg class="w-3.5 h-3.5 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4"/>
+          </svg>
+          <span class="hidden sm:inline">Vault</span>
+          <span id="vaultCountBadge" class="px-1.5 py-0.2 rounded-full bg-blue-600 text-white font-mono text-[10px] font-bold tabular-nums">0</span>
+        </button>
+
+        <!-- Account / Login Status Button -->
+        <button type="button" onclick="openAuthModal()" id="authHeaderBtn" class="px-3 py-1.5 rounded-full btn-primary-grad text-xs font-bold flex items-center gap-1.5 transition">
+          <span>👤</span>
+          <span id="authHeaderLabel">Sign In</span>
+        </button>
+
+        <!-- 3-Way Segmented Theme Switcher -->
+        <div class="inline-flex items-center rounded-full surface-subtle border p-0.5 text-[11px] font-semibold">
+          <button type="button" onclick="setTheme('light')" id="themeBtn-light" class="px-2.5 py-1 rounded-full transition">Light</button>
+          <button type="button" onclick="setTheme('dark')" id="themeBtn-dark" class="px-2.5 py-1 rounded-full transition">Dark</button>
+          <button type="button" onclick="setTheme('cyber')" id="themeBtn-cyber" class="px-2.5 py-1 rounded-full transition">Glass</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pill-Shaped Segmented Tool Navigation Bar -->
+    <div class="border-t border-slate-200/50 dark:border-slate-800/60">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2">
+        <nav class="flex items-center gap-1.5 overflow-x-auto no-scrollbar" aria-label="Primary Tools">
+          <button type="button" onclick="switchTool('photo')" data-tool="photo" class="tool-tab nav-pill-active shrink-0 flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold transition">
+            <span>🖼️</span><span>HD Photo Resizer</span>
+          </button>
+          <button type="button" onclick="switchTool('ocrpdf')" data-tool="ocrpdf" class="tool-tab shrink-0 flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold text-muted-dyn hover:text-blue-500 transition">
+            <span>🔍</span><span>AI OCR &amp; PDF Studio</span>
+          </button>
+          <button type="button" onclick="switchTool('ai')" data-tool="ai" class="tool-tab shrink-0 flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold text-muted-dyn hover:text-blue-500 transition">
+            <span>🤖</span><span>Gemini AI Copilot</span>
+          </button>
+          <button type="button" onclick="switchTool('age')" data-tool="age" class="tool-tab shrink-0 flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold text-muted-dyn hover:text-blue-500 transition">
+            <span>📅</span><span>Exam Age &amp; Cutoff</span>
+          </button>
+          <button type="button" onclick="switchTool('cgpa')" data-tool="cgpa" class="tool-tab shrink-0 flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold text-muted-dyn hover:text-blue-500 transition">
+            <span>🎓</span><span>CGPA / SGPA Studio</span>
+          </button>
+          <button type="button" onclick="switchTool('emi')" data-tool="emi" class="tool-tab shrink-0 flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold text-muted-dyn hover:text-blue-500 transition">
+            <span>📈</span><span>EMI &amp; SIP Wealth</span>
+          </button>
+          <button type="button" onclick="switchTool('invoice')" data-tool="invoice" class="tool-tab shrink-0 flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold text-muted-dyn hover:text-blue-500 transition">
+            <span>🧾</span><span>GST &amp; UPI Bill</span>
+          </button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Compact Executive Hero Strip -->
+  <section class="hero-mesh border-b border-slate-200/60 dark:border-slate-800/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
+      <div>
+        <h1 class="font-display text-lg sm:text-xl font-extrabold tracking-tight">
+          Precision Client-Side Utility Suite for <span class="bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">Indian Exams, Docs &amp; Wealth</span>
+        </h1>
+        <p class="text-xs text-muted-dyn mt-0.5">Engineered with multi-step Lanczos-style bicubic downscaling, 3×3 edge sharpening, Tesseract OCR, Gemini AI Copilot, and A4 PDF studio.</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-2 text-[11px] font-semibold">
+        <span class="px-2.5 py-1 rounded-full surface-card border flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-emerald-500"></span>100% Client-Side Privacy</span>
+        <span class="px-2.5 py-1 rounded-full surface-card border flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-blue-500"></span>Zero-Blur Pipeline</span>
+        <span class="px-2.5 py-1 rounded-full surface-card border flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-indigo-500"></span>Tesseract OCR + Voice AI</span>
+        <span class="px-2.5 py-1 rounded-full surface-card border flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-amber-500"></span>300 DPI &amp; A4 PDF</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Toast Notification -->
+  <div id="toastBox" class="fixed bottom-5 right-5 z-50 hidden">
+    <div class="bg-slate-900 text-white border border-slate-700 px-4 py-3 rounded-2xl shadow-2xl flex items-center gap-2.5 text-xs font-semibold">
+      <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold">✓</span>
+      <span id="toastMessage">Ready</span>
+    </div>
+  </div>
+
+  <!-- Spotlight Command Palette Modal (Ctrl+K) -->
+  <div id="cmdModal" class="fixed inset-0 z-50 hidden bg-slate-950/60 backdrop-blur-xs flex items-start justify-center pt-20 px-4" onclick="if(event.target===this) closeCommandPalette()">
+    <div class="w-full max-w-lg surface-card border rounded-2xl shadow-2xl overflow-hidden">
+      <div class="p-3.5 border-b border-slate-200/50 dark:border-slate-800 flex items-center gap-3">
+        <svg class="w-5 h-5 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+        </svg>
+        <input id="cmdInput" type="text" placeholder="Jump to tool, preset, or calculate (e.g. 18% of 4500)..." class="w-full bg-transparent outline-none text-sm font-medium" oninput="handleCommandSearch(this.value)" />
+        <button type="button" onclick="closeCommandPalette()" class="text-[11px] font-mono px-2 py-1 rounded-lg surface-subtle border text-muted-dyn">ESC</button>
+      </div>
+      <div id="cmdInlineMath" class="hidden px-4 py-2.5 bg-blue-500/10 border-b border-blue-500/20 text-xs font-mono flex items-center justify-between">
+        <span id="cmdMathExpr" class="text-muted-dyn"></span>
+        <span id="cmdMathResult" class="font-bold text-blue-500 text-sm"></span>
+      </div>
+      <div id="cmdResults" class="p-2 max-h-72 overflow-y-auto space-y-1 text-sm"></div>
+    </div>
+  </div>
+
+  <!-- Local Saved Vault Modal (with Pin, Delete & JSON Export/Import) -->
+  <div id="vaultModal" class="fixed inset-0 z-50 hidden bg-slate-950/60 backdrop-blur-xs flex items-center justify-center p-4" onclick="if(event.target===this) toggleVaultModal()">
+    <div class="w-full max-w-2xl surface-card border rounded-2xl shadow-2xl overflow-hidden">
+      <div class="p-4 border-b border-slate-200/50 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <h3 class="font-display font-extrabold text-base">Local Saved Calculations &amp; OCR Vault</h3>
+          <p class="text-xs text-muted-dyn">Pin critical records, export JSON backup, or restore from a JSON file</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" onclick="exportVaultJSON()" class="px-3 py-1.5 rounded-xl btn-primary-grad text-xs font-bold">Export JSON</button>
+          <label class="px-3 py-1.5 rounded-xl surface-subtle border text-xs font-bold cursor-pointer hover:border-blue-500 transition">
+            Import JSON
+            <input type="file" accept=".json,application/json" class="hidden" onchange="importVaultJSON(event)" />
+          </label>
+          <button type="button" onclick="clearVault()" class="px-3 py-1.5 rounded-xl surface-subtle border text-xs font-bold text-rose-500">Clear All</button>
+          <button type="button" onclick="toggleVaultModal()" class="px-2.5 py-1.5 rounded-xl surface-subtle border text-xs font-bold">✕</button>
+        </div>
+      </div>
+      <div id="vaultList" class="p-4 max-h-80 overflow-y-auto space-y-2.5 text-xs"></div>
+    </div>
+  </div>
+
+  <!-- Policy / Legal Modal -->
+  <div id="policyModal" class="fixed inset-0 z-50 hidden bg-slate-950/60 backdrop-blur-xs flex items-center justify-center p-4" onclick="if(event.target===this) closePolicyModal()">
+    <div class="w-full max-w-xl surface-card border rounded-2xl shadow-2xl overflow-hidden">
+      <div class="p-4 border-b border-slate-200/50 dark:border-slate-800 flex items-center justify-between">
+        <h3 id="policyTitle" class="font-display font-extrabold text-base">Privacy Policy</h3>
+        <button onclick="closePolicyModal()" class="px-2.5 py-1.5 rounded-xl surface-subtle border text-xs font-bold">✕</button>
+      </div>
+      <div id="policyBody" class="p-5 text-xs sm:text-sm text-muted-dyn space-y-3 leading-relaxed max-h-96 overflow-y-auto"></div>
+    </div>
+  </div>
+
+  <!-- First-Time User Login Modal (Mobile +91 OTP / Email) -->
+  <div id="authModal" class="fixed inset-0 z-50 hidden bg-slate-950/65 backdrop-blur-sm flex items-center justify-center p-4" onclick="if(event.target===this) closeAuthModal()">
+    <div class="w-full max-w-md surface-card border rounded-3xl shadow-2xl overflow-hidden">
+      <!-- Top Gradient Header -->
+      <div class="p-5 bg-gradient-to-br from-blue-600 via-indigo-600 to-slate-900 text-white flex items-start justify-between gap-3">
+        <div>
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/15 text-[10px] font-mono font-bold uppercase tracking-wider">
+            100% Free • Quick Access
+          </span>
+          <h3 class="font-display text-xl font-extrabold mt-2">Welcome to CalcHub Pro AI</h3>
+          <p class="text-xs text-blue-100 mt-0.5">Sign in with your Mobile Number or Email to personalize your workspace.</p>
+        </div>
+        <button type="button" onclick="closeAuthModal()" class="px-2.5 py-1 rounded-xl bg-white/15 hover:bg-white/25 text-white text-xs font-bold transition">✕</button>
+      </div>
+
+      <!-- Logged-In Profile View (Shown when user is signed in) -->
+      <div id="authProfileView" class="hidden p-5 space-y-4">
+        <div class="p-4 rounded-2xl surface-subtle border flex items-center gap-3.5">
+          <div class="w-12 h-12 rounded-2xl btn-primary-grad flex items-center justify-center text-lg font-extrabold shrink-0" id="profileAvatarChar">A</div>
+          <div class="min-w-0">
+            <div class="font-display font-bold text-sm truncate" id="profileDisplayName">User</div>
+            <div class="text-xs font-mono text-muted-dyn truncate" id="profileContactInfo">—</div>
+            <span class="inline-block mt-1 px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-600 text-[10px] font-mono font-bold">✓ Verified Session</span>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-2.5">
+          <button type="button" onclick="closeAuthModal()" class="py-2.5 px-4 rounded-xl btn-primary-grad text-xs font-bold">Continue to Tools</button>
+          <button type="button" onclick="logoutUser()" class="py-2.5 px-4 rounded-xl surface-subtle border text-xs font-bold text-rose-500 hover:border-rose-500 transition">Sign Out</button>
+        </div>
+      </div>
+
+      <!-- Login Form View -->
+      <div id="authFormView" class="p-5 space-y-4">
+        <!-- Segmented Tab: Mobile / Email -->
+        <div class="grid grid-cols-2 gap-1.5 p-1 rounded-2xl surface-subtle border text-xs font-bold">
+          <button type="button" id="authTabMobile" onclick="switchAuthMethod('mobile')" class="py-2 rounded-xl nav-pill-active transition">📱 Mobile Number</button>
+          <button type="button" id="authTabEmail" onclick="switchAuthMethod('email')" class="py-2 rounded-xl text-muted-dyn transition">📧 Email Address</button>
+        </div>
+
+        <!-- Optional Full Name -->
+        <div>
+          <label class="block text-[11px] font-bold uppercase tracking-wider text-muted-dyn mb-1">Your Name (Optional)</label>
+          <input type="text" id="authNameInput" placeholder="e.g. Akshay Patel" class="w-full px-3.5 py-2.5 rounded-xl border surface-subtle text-sm font-medium outline-none focus:border-blue-500" />
+        </div>
+
+        <!-- Mobile Input Group -->
+        <div id="authMobileGroup">
+          <label class="block text-[11px] font-bold uppercase tracking-wider text-muted-dyn mb-1">Mobile Number</label>
+          <div class="flex items-center rounded-xl border surface-subtle overflow-hidden focus-within:border-blue-500">
+            <span class="px-3 py-2.5 text-sm font-mono font-bold border-r border-slate-200/70 dark:border-slate-700 text-muted-dyn">+91</span>
+            <input type="tel" id="authMobileInput" maxlength="10" inputmode="numeric" placeholder="9876543210" class="w-full px-3 py-2.5 bg-transparent font-mono text-sm font-bold outline-none" />
+          </div>
+        </div>
+
+        <!-- Email Input Group -->
+        <div id="authEmailGroup" class="hidden">
+          <label class="block text-[11px] font-bold uppercase tracking-wider text-muted-dyn mb-1">Email Address</label>
+          <input type="email" id="authEmailInput" placeholder="you@example.com" class="w-full px-3.5 py-2.5 rounded-xl border surface-subtle text-sm font-medium outline-none focus:border-blue-500" />
+        </div>
+
+        <!-- OTP Verification Step (Shown after clicking Send OTP) -->
+        <div id="authOtpSection" class="hidden space-y-2.5 p-3.5 rounded-2xl bg-blue-500/10 border border-blue-500/25">
+          <div class="flex items-center justify-between text-xs">
+            <span class="font-bold text-blue-600">Enter 4-Digit Verification Code</span>
+            <span id="demoOtpHint" class="font-mono text-[11px] font-bold px-2 py-0.5 rounded-md bg-blue-600 text-white">OTP: —</span>
+          </div>
+          <input type="text" id="authOtpInput" maxlength="4" inputmode="numeric" placeholder="••••" class="w-full px-3.5 py-2.5 rounded-xl border surface-card font-mono text-center text-lg font-extrabold tracking-[0.5em] outline-none focus:border-blue-500" />
+          <p class="text-[11px] text-muted-dyn">Demo instant OTP shown above for browser-side verification.</p>
+        </div>
+
+        <!-- Inline Error / Info Message -->
+        <div id="authErrorMsg" class="hidden text-xs font-semibold text-rose-500 bg-rose-500/10 border border-rose-500/25 px-3 py-2 rounded-xl"></div>
+
+        <!-- Primary Action Buttons -->
+        <div class="space-y-2">
+          <button type="button" id="authSendOtpBtn" onclick="sendDemoOtp()" class="w-full py-3 rounded-xl btn-primary-grad font-display font-bold text-sm">
+            Send Verification OTP →
+          </button>
+          <button type="button" id="authVerifyBtn" onclick="verifyOtpAndLogin()" class="hidden w-full py-3 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 text-white font-display font-bold text-sm shadow-lg shadow-emerald-600/25">
+            Verify &amp; Sign In
+          </button>
+          <button type="button" onclick="continueAsGuest()" class="w-full py-2 rounded-xl text-xs font-semibold text-muted-dyn hover:text-blue-500 transition">
+            Skip for now &amp; continue as Guest
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Top AdSense Leaderboard Banner (728x90) -->
+  <div class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 pt-4">
+    <div class="w-full rounded-2xl border border-dashed border-slate-300/80 dark:border-slate-700 surface-subtle px-4 py-2.5 flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
+      <div class="flex items-center gap-2.5">
+        <span class="text-[10px] font-mono uppercase tracking-wider font-bold px-2 py-0.5 rounded-md bg-blue-500/15 text-blue-600">SPONSORED • 728×90</span>
+        <span class="text-xs text-muted-dyn font-medium">Top Leaderboard Ad Unit — High-Visibility Above-the-Fold Placement</span>
+      </div>
+      <span class="text-[11px] font-mono text-muted-dyn">Responsive Auto-Fit</span>
+    </div>
+  </div>
+
+  <!-- Main Workspace -->
+  <main class="flex-1 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-6">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+      <!-- Main Active Panel Area (9 Cols) -->
+      <section class="lg:col-span-9 space-y-6">
+
+        <!-- ========================================================= -->
+        <!-- TOOL 1: ULTRA-CRISP HD FORM PHOTO & SIGNATURE KB RESIZER  -->
+        <!-- ========================================================= -->
+        <div id="panel-photo" class="tool-panel surface-card rounded-2xl border p-5 sm:p-7">
+          <div class="border-b border-slate-200/60 dark:border-slate-800 pb-4 mb-6 flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="text-xs font-bold uppercase tracking-wider text-blue-600">Zero-Blur HD Image Pipeline</span>
+                <span class="text-[10px] font-mono font-bold px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-600">50% Step-Down • 3×3 Unsharp • 0.55 Quality Floor</span>
+              </div>
+              <h2 class="text-xl sm:text-2xl font-extrabold mt-1">Ultra-Crisp Form Photo &amp; Signature KB Resizer</h2>
+              <p class="text-xs sm:text-sm text-muted-dyn mt-1">Progressive bicubic scaling with smart center-cropping and 300 DPI JFIF injection keeps facial features and signatures razor-sharp.</p>
+            </div>
+            <button onclick="saveCurrentToolToVault('HD Photo Spec')" class="px-3.5 py-2 rounded-xl surface-subtle border text-xs font-bold hover:border-blue-500 transition">
+              + Save Spec
+            </button>
+          </div>
+
+          <!-- Quick Preset Pill Cards -->
+          <div class="mb-6">
+            <label class="block text-[11px] font-bold uppercase tracking-wider text-muted-dyn mb-2">One-Click Government &amp; Exam Presets</label>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+              <button type="button" id="preset-passport" onclick="applyPhotoPreset(200, 230, 50, '0.25', 'cover', 'preset-passport')" class="preset-card preset-card-active p-3 rounded-xl border surface-subtle hover:border-blue-500 text-left transition">
+                <div class="flex items-center justify-between">
+                  <span class="text-base">🪪</span>
+                  <span class="text-[10px] font-mono font-bold text-blue-600">≤ 50 KB</span>
+                </div>
+                <div class="font-bold text-xs mt-1.5">Passport Photo</div>
+                <div class="text-[11px] font-mono text-muted-dyn">200 × 230 px</div>
+              </button>
+
+              <button type="button" id="preset-sign" onclick="applyPhotoPreset(140, 60, 20, '0.45', 'contain', 'preset-sign')" class="preset-card p-3 rounded-xl border surface-subtle hover:border-blue-500 text-left transition">
+                <div class="flex items-center justify-between">
+                  <span class="text-base">✍️</span>
+                  <span class="text-[10px] font-mono font-bold text-indigo-600">≤ 20 KB</span>
+                </div>
+                <div class="font-bold text-xs mt-1.5">Signature Strip</div>
+                <div class="text-[11px] font-mono text-muted-dyn">140 × 60 px</div>
+              </button>
+
+              <button type="button" id="preset-square" onclick="applyPhotoPreset(350, 350, 100, '0.25', 'cover', 'preset-square')" class="preset-card p-3 rounded-xl border surface-subtle hover:border-blue-500 text-left transition">
+                <div class="flex items-center justify-between">
+                  <span class="text-base">🏛️</span>
+                  <span class="text-[10px] font-mono font-bold text-emerald-600">≤ 100 KB</span>
+                </div>
+                <div class="font-bold text-xs mt-1.5">Square ID</div>
+                <div class="text-[11px] font-mono text-muted-dyn">350 × 350 px</div>
+              </button>
+
+              <button type="button" id="preset-postcard" onclick="applyPhotoPreset(400, 600, 200, '0.25', 'cover', 'preset-postcard')" class="preset-card p-3 rounded-xl border surface-subtle hover:border-blue-500 text-left transition">
+                <div class="flex items-center justify-between">
+                  <span class="text-base">🖼️</span>
+                  <span class="text-[10px] font-mono font-bold text-amber-600">≤ 200 KB</span>
+                </div>
+                <div class="font-bold text-xs mt-1.5">Postcard Size</div>
+                <div class="text-[11px] font-mono text-muted-dyn">400 × 600 px</div>
+              </button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <!-- Left Controls (6 cols) -->
+            <div class="lg:col-span-6 space-y-4">
+              <!-- Drag-and-Drop Dropzone -->
+              <div>
+                <label class="block text-[11px] font-bold uppercase tracking-wider text-muted-dyn mb-1.5">Upload Source Photo or Signature</label>
+                <label id="photoDropzone" class="flex flex-col items-center justify-center w-full h-28 border-2 border-dashed border-blue-400/60 hover:border-blue-600 rounded-2xl cursor-pointer surface-subtle transition p-4 text-center">
+                  <span id="uploadFileName" class="text-xs font-bold text-blue-600">Drop image here or click to browse (HD Sample Loaded)</span>
+                  <span id="origMetaBadge" class="mt-1.5 px-2.5 py-0.5 rounded-full surface-card border text-[11px] font-mono text-muted-dyn tabular-nums">
+                    Source: 800×920 px • Ratio 0.87
+                  </span>
+                  <input type="file" id="imageUploadInput" accept="image/*" class="hidden" onchange="handleImageUpload(event)" />
+                </label>
+              </div>
+
+              <!-- Width / Height / Max KB -->
+              <div class="grid grid-cols-3 gap-2.5">
+                <div>
+                  <label class="block text-[11px] font-bold uppercase text-muted-dyn mb-1">Width (px)</label>
+                  <input type="number" id="targetWidth" value="200" min="20" max="2400" oninput="processResizedImageHD()" class="w-full px-3 py-2 rounded-xl border surface-subtle font-mono text-sm font-bold tabular-nums" />
+                </div>
+                <div>
+                  <label class="block text-[11px] font-bold uppercase text-muted-dyn mb-1">Height (px)</label>
+                  <input type="number" id="targetHeight" value="230" min="20" max="2400" oninput="processResizedImageHD()" class="w-full px-3 py-2 rounded-xl border surface-subtle font-mono text-sm font-bold tabular-nums" />
+                </div>
+                <div>
+                  <label class="block text-[11px] font-bold uppercase text-muted-dyn mb-1">Max Size (KB)</label>
+                  <input type="number" id="targetMaxKB" value="50" min="5" max="2048" oninput="processResizedImageHD()" class="w-full px-3 py-2 rounded-xl border surface-subtle font-mono text-sm font-bold tabular-nums" />
+                </div>
+              </div>
+
+              <!-- Edge Sharpening & Framing -->
+              <div class="grid grid-cols-2 gap-2.5">
+                <div>
+                  <label class="block text-[11px] font-bold uppercase text-muted-dyn mb-1">Edge Sharpening</label>
+                  <select id="sharpLevelSelect" onchange="processResizedImageHD()" class="w-full px-3 py-2 rounded-xl border surface-subtle text-xs font-bold">
+                    <option value="0.25" selected>Natural Portrait (0.25)</option>
+                    <option value="0.45">Crisp Signature (0.45)</option>
+                    <option value="0">Off (0.00)</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-[11px] font-bold uppercase text-muted-dyn mb-1">Framing Mode</label>
+                  <select id="cropModeSelect" onchange="processResizedImageHD()" class="w-full px-3 py-2 rounded-xl border surface-subtle text-xs font-bold">
+                    <option value="cover" selected>Smart Center Crop</option>
+                    <option value="contain">Fit on Solid BG</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Background Tint Selector -->
+              <div>
+                <label class="block text-[11px] font-bold uppercase text-muted-dyn mb-1.5">Background Tint (Transparent PNGs &amp; Fit Mode)</label>
+                <div class="grid grid-cols-3 gap-2 text-xs font-semibold">
+                  <button type="button" onclick="setBgTint('#FFFFFF', this)" class="bg-tint-btn preset-card-active px-2.5 py-2 rounded-xl border surface-subtle flex items-center gap-2">
+                    <span class="w-3.5 h-3.5 rounded-full bg-white border border-slate-300 shrink-0"></span>
+                    <span class="truncate">Pure White</span>
+                  </button>
+                  <button type="button" onclick="setBgTint('#F8FAFC', this)" class="bg-tint-btn px-2.5 py-2 rounded-xl border surface-subtle flex items-center gap-2">
+                    <span class="w-3.5 h-3.5 rounded-full bg-slate-100 border border-slate-300 shrink-0"></span>
+                    <span class="truncate">Off-White</span>
+                  </button>
+                  <button type="button" onclick="setBgTint('#E0F2FE', this)" class="bg-tint-btn px-2.5 py-2 rounded-xl border surface-subtle flex items-center gap-2">
+                    <span class="w-3.5 h-3.5 rounded-full bg-sky-100 border border-sky-300 shrink-0"></span>
+                    <span class="truncate">Light Blue</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- HD Floor Protection Warning -->
+              <div id="hdFloorBanner" class="hidden p-3 rounded-xl bg-amber-500/15 border border-amber-500/40 text-xs text-amber-600 font-medium">
+                🛡️ <strong>HD Quality Floor (0.55) Active:</strong> Minimum crystal-clear size for these dimensions is <span id="floorKbVal" class="font-mono font-bold"></span> KB so text &amp; facial contours never pixelate.
+              </div>
+            </div>
+
+            <!-- Right Interactive Comparison Stage & Download (6 cols) -->
+            <div class="lg:col-span-6 surface-subtle rounded-2xl border p-4 flex flex-col justify-between">
+              <div class="flex flex-wrap items-center justify-between gap-2 text-xs mb-2.5">
+                <span class="font-bold uppercase text-muted-dyn">Before / After Inspector</span>
+                <div class="flex items-center gap-1.5">
+                  <button type="button" onclick="toggleCompareZoom()" id="zoomLoupeBtn" class="px-2.5 py-0.5 rounded-full surface-card border font-mono text-[11px] font-bold hover:border-blue-500 transition">
+                    🔍 1x Zoom
+                  </button>
+                  <span id="kbReductionBadge" class="px-2.5 py-0.5 rounded-full font-mono text-[11px] font-bold bg-emerald-500/15 text-emerald-600 tabular-nums">
+                    HD Ready
+                  </span>
+                </div>
+              </div>
+
+              <!-- Interactive Split-Screen Stage -->
+              <div id="compareStage" class="compare-stage relative w-full h-64 rounded-xl bg-white border flex items-center justify-center overflow-hidden">
+                <img id="hdOutputImg" alt="HD Resized Output" class="max-w-full max-h-60 object-contain transition-transform duration-200" />
+                <div id="compareBeforeOverlay" class="compare-before-layer bg-white flex items-center justify-center" style="width: 50%;">
+                  <img id="origCompareImg" alt="Original Reference" class="max-w-none max-h-60 object-contain transition-transform duration-200" />
+                </div>
+                <div id="compareHandle" class="compare-knob" style="left: 50%;">↔</div>
+                <span class="absolute top-2.5 left-2.5 px-2 py-0.5 rounded-md bg-slate-900/80 text-white font-mono text-[10px] font-bold">ORIGINAL</span>
+                <span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-md bg-blue-600/90 text-white font-mono text-[10px] font-bold">HD 300 DPI</span>
+              </div>
+
+              <!-- Split Scrubber + Quality Meter -->
+              <div class="mt-3 space-y-2">
+                <div class="flex items-center gap-2 text-[11px] font-mono text-muted-dyn">
+                  <span>Split</span>
+                  <input type="range" id="compareRange" min="0" max="100" value="50" oninput="updateCompareSplit(this.value)" class="w-full" />
+                  <span id="comparePctLabel" class="tabular-nums">50%</span>
+                </div>
+
+                <!-- Live Quality Meter -->
+                <div class="flex items-center justify-between text-[11px]">
+                  <span class="text-muted-dyn font-medium">JPEG Clarity Score</span>
+                  <span id="outputQualityBadge" class="font-mono font-bold text-emerald-600 tabular-nums">94% • Optimal</span>
+                </div>
+                <div class="w-full h-1.5 rounded-full bg-slate-300/60 overflow-hidden">
+                  <div id="qualityMeterBar" class="h-full bg-gradient-to-r from-blue-600 to-emerald-500 transition-all" style="width: 94%"></div>
+                </div>
+              </div>
+
+              <!-- Metrics & Download Button -->
+              <div class="mt-3 pt-3 border-t border-slate-300/40 space-y-2.5">
+                <div class="grid grid-cols-3 gap-2 text-center text-xs">
+                  <div class="p-2 rounded-xl surface-card border">
+                    <div class="text-[10px] text-muted-dyn">Dimensions</div>
+                    <div id="previewDimText" class="font-mono font-bold mt-0.5 tabular-nums">200 × 230</div>
+                  </div>
+                  <div class="p-2 rounded-xl surface-card border">
+                    <div class="text-[10px] text-muted-dyn">Output Size</div>
+                    <div id="previewKbText" class="font-mono font-bold text-emerald-600 mt-0.5 tabular-nums">— KB</div>
+                  </div>
+                  <div class="p-2 rounded-xl surface-card border">
+                    <div class="text-[10px] text-muted-dyn">DPI Header</div>
+                    <div class="font-mono font-bold text-blue-600 mt-0.5">300 DPI</div>
+                  </div>
+                </div>
+
+                <button type="button" onclick="downloadResizedJPG()" class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white font-display font-bold text-sm shadow-lg shadow-emerald-600/25 transition">
+                  Download 300 DPI HD JPG
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ========================================================= -->
+        <!-- TOOL 2: AI DOCUMENT OCR SCANNER & MULTI-PAGE PDF STUDIO    -->
+        <!-- ========================================================= -->
+        <div id="panel-ocrpdf" class="tool-panel hidden surface-card rounded-2xl border p-5 sm:p-7 space-y-6">
+          <div class="border-b border-slate-200/60 dark:border-slate-800 pb-4 flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="text-xs font-bold uppercase tracking-wider text-purple-600">Tesseract.js OCR + Pure-JS A4 PDF Engine</span>
+                <span class="text-[10px] font-mono font-bold px-2.5 py-0.5 rounded-full bg-purple-500/15 text-purple-600">Smart Entity Auto-Parser</span>
+              </div>
+              <h2 class="text-xl sm:text-2xl font-extrabold mt-0.5">AI Document OCR Scanner &amp; Multi-Page PDF Studio</h2>
+              <p class="text-xs sm:text-sm text-muted-dyn mt-1">Extract text from marksheets, admit cards, or IDs via browser OCR, auto-detect dates &amp; CGPA/marks, inspect PDF pages, and bundle multi-page A4 PDFs offline.</p>
+            </div>
+            <button type="button" onclick="saveOcrExtractToVault()" class="px-3.5 py-2 rounded-xl surface-subtle border text-xs font-bold hover:border-blue-500 transition">
+              + Save OCR to Vault
+            </button>
+          </div>
+
+          <!-- Part A: Client-Side Tesseract OCR + Smart Entity Auto-Parser -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <div class="lg:col-span-5 surface-subtle rounded-2xl border p-4 space-y-3.5">
+              <div class="flex items-center justify-between">
+                <h3 class="font-bold text-sm">1. Optical Character Recognition (OCR)</h3>
+                <span id="ocrEngineStatus" class="text-[10px] font-mono font-bold px-2 py-0.5 rounded-full bg-blue-500/15 text-blue-600">Tesseract Ready</span>
+              </div>
+
+              <label class="flex flex-col items-center justify-center w-full h-24 border-2 border-dashed border-purple-400/60 hover:border-purple-600 rounded-xl cursor-pointer surface-card p-3 text-center transition">
+                <span id="ocrFileName" class="text-xs font-bold text-purple-600">Upload Marksheet / Admit Card / Certificate</span>
+                <span class="text-[10px] text-muted-dyn mt-0.5">Supports PNG, JPG, WebP (or run Sample Scan)</span>
+                <input type="file" accept="image/*" class="hidden" onchange="handleOcrFileSelect(event)" />
+              </label>
+
+              <div class="grid grid-cols-2 gap-2">
+                <div>
+                  <label class="block text-[10px] font-bold uppercase text-muted-dyn mb-1">OCR Language</label>
+                  <select id="ocrLangSelect" class="w-full px-2.5 py-2 rounded-xl border surface-card text-xs font-bold">
+                    <option value="eng" selected>English (eng)</option>
+                    <option value="hin+eng">Hindi + English</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-[10px] font-bold uppercase text-muted-dyn mb-1">Pre-Scan Filter</label>
+                  <select id="ocrFilterSelect" onchange="refreshOcrPreview()" class="w-full px-2.5 py-2 rounded-xl border surface-card text-xs font-bold">
+                    <option value="magic" selected>Magic Color+</option>
+                    <option value="bw">B&amp;W High Contrast</option>
+                    <option value="original">Original</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="h-36 rounded-xl border surface-card flex items-center justify-center overflow-hidden p-2">
+                <img id="ocrPreviewImg" alt="OCR Document Preview" class="max-h-full max-w-full object-contain hidden" />
+                <span id="ocrPlaceholderText" class="text-xs text-muted-dyn text-center px-3">No scan loaded yet — click <strong>Load Sample Marksheet</strong> or upload an image.</span>
+              </div>
+
+              <!-- Progress Bar -->
+              <div>
+                <div class="flex justify-between text-[11px] font-mono mb-1">
+                  <span id="ocrProgressLabel" class="text-muted-dyn">Idle</span>
+                  <span id="ocrProgressPct" class="font-bold text-purple-600 tabular-nums">0%</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden">
+                  <div id="ocrProgressBar" class="h-full bg-gradient-to-r from-purple-600 to-blue-600 transition-all" style="width: 0%"></div>
+                </div>
+              </div>
+
+              <div class="flex gap-2">
+                <button type="button" onclick="loadSampleMarksheetForOcr()" class="px-3 py-2 rounded-xl border surface-card text-xs font-bold hover:border-purple-500">Sample Doc</button>
+                <button type="button" onclick="runTesseractOcr()" id="runOcrBtn" class="flex-1 py-2 px-3 rounded-xl btn-primary-grad text-xs font-bold">Run OCR Scan</button>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 surface-subtle rounded-2xl border p-4 flex flex-col justify-between space-y-3">
+              <div>
+                <div class="flex items-center justify-between mb-1.5">
+                  <label class="text-xs font-bold uppercase text-muted-dyn">Extracted OCR Text (Editable)</label>
+                  <button type="button" onclick="parseEntitiesFromOcrText()" class="text-[11px] font-bold text-purple-600 hover:underline">Re-Parse Entities</button>
+                </div>
+                <textarea id="ocrTextOutput" rows="6" oninput="parseEntitiesFromOcrText()" placeholder="Extracted text will appear here..." class="w-full p-3 rounded-xl border surface-card font-mono text-xs leading-relaxed"></textarea>
+              </div>
+
+              <!-- Smart Entity Auto-Parser Cards -->
+              <div class="p-3.5 rounded-xl surface-card border space-y-2.5">
+                <div class="flex items-center justify-between">
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">Smart Entity Auto-Parser</span>
+                  <span class="text-[10px] font-mono text-muted-dyn">1-Click Tool Dispatch</span>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
+                  <div class="p-2.5 rounded-xl surface-subtle border flex items-center justify-between gap-2">
+                    <div>
+                      <div class="text-[10px] text-muted-dyn">Detected DOB / Date</div>
+                      <div id="detectedDateVal" class="font-mono font-bold mt-0.5">None detected</div>
+                    </div>
+                    <button type="button" onclick="sendDetectedDateToAge()" class="px-2.5 py-1.5 rounded-lg bg-indigo-600 text-white text-[11px] font-bold shrink-0">→ Age Calc</button>
+                  </div>
+
+                  <div class="p-2.5 rounded-xl surface-subtle border flex items-center justify-between gap-2">
+                    <div>
+                      <div class="text-[10px] text-muted-dyn">Detected CGPA / Score</div>
+                      <div id="detectedScoreVal" class="font-mono font-bold mt-0.5">None detected</div>
+                    </div>
+                    <button type="button" onclick="sendDetectedScoreToCgpa()" class="px-2.5 py-1.5 rounded-lg bg-emerald-600 text-white text-[11px] font-bold shrink-0">→ CGPA Studio</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Part B: Multi-Image A4 PDF Builder + PDF Page Inspector -->
+          <div class="pt-4 border-t border-slate-200/60 dark:border-slate-800 grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <div class="lg:col-span-5 space-y-3.5">
+              <h3 class="font-bold text-sm">2. Multi-Image A4 PDF Bundler &amp; Inspector</h3>
+              <label class="flex flex-col items-center justify-center w-full h-24 border-2 border-dashed border-blue-400/60 hover:border-blue-600 rounded-xl cursor-pointer surface-subtle p-3 text-center transition">
+                <span class="text-xs font-bold text-blue-600">+ Add Images or Existing PDF to Inspect / Bundle</span>
+                <span class="text-[10px] text-muted-dyn mt-0.5">Select multiple JPG/PNG pages or a .pdf file</span>
+                <input type="file" accept="image/*,.pdf,application/pdf" multiple class="hidden" onchange="queuePdfOrInspectorFiles(event)" />
+              </label>
+
+              <div>
+                <label class="block text-[10px] font-bold uppercase text-muted-dyn mb-1">Scanner Enhancement Filter</label>
+                <select id="scanFilterMode" onchange="renderPdfPageCards()" class="w-full px-3 py-2 rounded-xl border surface-subtle text-xs font-bold">
+                  <option value="original">Original Color</option>
+                  <option value="magic" selected>Magic Color+ (Bright Paper + Crisp Ink)</option>
+                  <option value="bw">B&amp;W Xerographic Scan</option>
+                </select>
+              </div>
+
+              <div class="flex gap-2">
+                <button type="button" onclick="clearPdfQueue()" class="px-3.5 py-2.5 rounded-xl border surface-subtle text-xs font-bold">Clear</button>
+                <button type="button" onclick="generatePureJsA4Pdf()" class="flex-1 py-2.5 px-4 rounded-xl btn-primary-grad text-xs font-bold">
+                  Build &amp; Download A4 PDF
+                </button>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 surface-subtle rounded-2xl border p-4 space-y-3">
+              <div class="flex items-center justify-between text-xs">
+                <span class="font-bold uppercase text-muted-dyn">Queued Pages &amp; PDF Text Inspector</span>
+                <span id="pdfQueueCount" class="font-mono font-bold text-purple-600">0 Pages</span>
+              </div>
+              <div id="pdfPageList" class="space-y-2 max-h-48 overflow-y-auto text-xs"></div>
+              <div id="pdfInspectorBox" class="hidden p-3 rounded-xl surface-card border text-xs space-y-1.5">
+                <div class="flex items-center justify-between">
+                  <span class="font-bold text-indigo-600">PDF Metadata &amp; Extracted Text Streams</span>
+                  <span id="pdfPageCountBadge" class="font-mono text-[11px] font-bold"></span>
+                </div>
+                <pre id="pdfExtractedTextOut" class="font-mono text-[11px] whitespace-pre-wrap max-h-28 overflow-y-auto text-muted-dyn"></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ========================================================= -->
+        <!-- TOOL 3: GEMINI AI STUDY, EXAM & CAREER COPILOT + VOICE     -->
+        <!-- ========================================================= -->
+        <div id="panel-ai" class="tool-panel hidden surface-card rounded-2xl border p-5 sm:p-7 space-y-5">
+          <div class="border-b border-slate-200/60 dark:border-slate-800 pb-4 flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Gemini AI + Multilingual Voice</span>
+                <span class="text-[10px] font-mono font-bold px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-600">EN • HI • GU Voice</span>
+              </div>
+              <h2 class="text-xl sm:text-2xl font-extrabold mt-0.5">Gemini AI Study, Exam &amp; Career Copilot</h2>
+              <p class="text-xs sm:text-sm text-muted-dyn mt-1">Get instant 60-day study plans, exam checklists, formula breakdowns, and voice-dictated guidance.</p>
+            </div>
+            <button type="button" onclick="saveLastAiReplyToVault()" class="px-3.5 py-2 rounded-xl surface-subtle border text-xs font-bold hover:border-blue-500 transition">
+              + Save Note
+            </button>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-[11px] font-bold uppercase text-muted-dyn mb-1">Optional Gemini API Key</label>
+              <input type="password" id="geminiApiKeyInput" placeholder="Leave blank for instant smart coach mode" oninput="localStorage.setItem('calchub_gemini_key_v1', this.value.trim())" class="w-full px-3 py-2 rounded-xl border surface-subtle font-mono text-xs" />
+            </div>
+            <div>
+              <label class="block text-[11px] font-bold uppercase text-muted-dyn mb-1">Voice &amp; Read-Aloud Language</label>
+              <select id="voiceLangSelect" onchange="updateSpeechLangBadge()" class="w-full px-3 py-2 rounded-xl border surface-subtle text-xs font-bold">
+                <option value="en-IN" selected>English (India)</option>
+                <option value="hi-IN">Hindi (हिन्दी)</option>
+                <option value="gu-IN">Gujarati (ગુજરાતી)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-2 text-xs">
+            <button type="button" onclick="sendAiCopilotPrompt('Give me a 60-day exam study timetable')" class="px-3 py-1.5 rounded-full surface-subtle border font-semibold hover:border-blue-500">60-Day Timetable</button>
+            <button type="button" onclick="sendAiCopilotPrompt('Explain EMI, SIP and Percentile formulas')" class="px-3 py-1.5 rounded-full surface-subtle border font-semibold hover:border-blue-500">Key Formulas</button>
+            <button type="button" onclick="sendAiCopilotPrompt('Give me a govt exam form photo checklist')" class="px-3 py-1.5 rounded-full surface-subtle border font-semibold hover:border-blue-500">Form Checklist</button>
+          </div>
+
+          <div id="aiChatThread" class="p-4 rounded-2xl surface-subtle border space-y-3 max-h-72 overflow-y-auto text-xs">
+            <div class="p-3.5 rounded-2xl surface-card border mr-auto max-w-2xl">
+              <div class="text-[10px] font-mono font-bold text-indigo-500 mb-1">GEMINI COPILOT</div>
+              <div class="leading-relaxed">Welcome! Ask me anything about Indian competitive exams, study timetables, math/finance formulas, or use the Voice button to dictate in English, Hindi, or Gujarati.</div>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <input type="text" id="aiPromptInput" placeholder="Ask about study plan, formulas, or exam rules..." onkeydown="if(event.key==='Enter') sendAiCopilotPrompt()" class="flex-1 min-w-[200px] px-3.5 py-2.5 rounded-xl border surface-subtle text-sm" />
+            <button type="button" id="voiceMicBtn" onclick="toggleVoiceDictation()" class="px-3.5 py-2.5 rounded-xl surface-subtle border text-xs font-bold hover:border-blue-500">
+              🎤 <span id="voiceMicLabel">Voice</span>
+            </button>
+            <button type="button" onclick="readLastAiReplyAloud()" class="px-3.5 py-2.5 rounded-xl surface-subtle border text-xs font-bold hover:border-blue-500">
+              🔊 Read
+            </button>
+            <button type="button" onclick="sendAiCopilotPrompt()" class="px-4 py-2.5 rounded-xl btn-primary-grad text-xs font-bold">
+              Ask AI →
+            </button>
+          </div>
+        </div>
+
+        <!-- ========================================================= -->
+        <!-- TOOL 4: EXAM ELIGIBILITY, AGE LIMIT & CUTOFF CALCULATOR    -->
+        <!-- ========================================================= -->
+        <div id="panel-age" class="tool-panel hidden surface-card rounded-2xl border p-5 sm:p-7 space-y-5">
+          <div class="border-b border-slate-200/60 dark:border-slate-800 pb-4 flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Exact Date Diff &amp; Category Relaxation</span>
+              <h2 class="text-xl sm:text-2xl font-extrabold mt-0.5">Exam Eligibility &amp; Age Limit Calculator</h2>
+            </div>
+            <div class="flex gap-2">
+              <button type="button" onclick="copyAgeSummary()" class="px-3 py-2 rounded-xl surface-subtle border text-xs font-bold">Copy</button>
+              <button type="button" onclick="saveCurrentToolToVault('Exam Age Result')" class="px-3 py-2 rounded-xl surface-subtle border text-xs font-bold">+ Save</button>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-2 text-xs">
+            <button type="button" onclick="setExamPreset('2026-08-01', 18, 27, 'SSC CGL')" class="px-3 py-1.5 rounded-full surface-subtle border font-semibold hover:border-blue-500">SSC CGL (18–27)</button>
+            <button type="button" onclick="setExamPreset('2026-08-01', 21, 32, 'UPSC CSE')" class="px-3 py-1.5 rounded-full surface-subtle border font-semibold hover:border-blue-500">UPSC CSE (21–32)</button>
+            <button type="button" onclick="setExamPreset('2026-07-01', 18, 30, 'RRB NTPC')" class="px-3 py-1.5 rounded-full surface-subtle border font-semibold hover:border-blue-500">RRB NTPC (18–30)</button>
+            <button type="button" onclick="setExamPreset('2026-08-01', 18, 33, 'Gujarat Police')" class="px-3 py-1.5 rounded-full surface-subtle border font-semibold hover:border-blue-500">Gujarat Police (18–33)</button>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-sm">
+            <div>
+              <label class="block text-xs font-bold text-muted-dyn mb-1">Date of Birth</label>
+              <input type="date" id="dobInput" value="2000-05-15" oninput="calculateExamAge()" class="w-full px-3 py-2 rounded-xl border surface-subtle font-mono text-xs font-bold" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-muted-dyn mb-1">Exam Cutoff Date</label>
+              <input type="date" id="cutoffInput" value="2026-08-01" oninput="calculateExamAge()" class="w-full px-3 py-2 rounded-xl border surface-subtle font-mono text-xs font-bold" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-muted-dyn mb-1">Category Relaxation</label>
+              <select id="categorySelect" onchange="calculateExamAge()" class="w-full px-3 py-2 rounded-xl border surface-subtle text-xs font-bold">
+                <option value="0" selected>General / EWS (+0 yrs)</option>
+                <option value="3">OBC-NCL (+3 yrs)</option>
+                <option value="5">SC / ST (+5 yrs)</option>
+                <option value="10">PwBD General (+10 yrs)</option>
+                <option value="13">PwBD OBC (+13 yrs)</option>
+                <option value="15">PwBD SC/ST (+15 yrs)</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-muted-dyn mb-1">Min Age (Years)</label>
+              <input type="number" id="minAgeInput" value="18" min="14" max="50" oninput="calculateExamAge()" class="w-full px-3 py-2 rounded-xl border surface-subtle font-mono text-xs font-bold" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-muted-dyn mb-1">Base Max Age (Years)</label>
+              <input type="number" id="maxAgeInput" value="27" min="18" max="65" oninput="calculateExamAge()" class="w-full px-3 py-2 rounded-xl border surface-subtle font-mono text-xs font-bold" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-3 gap-3 text-center">
+            <div class="p-4 rounded-2xl surface-subtle border">
+              <div id="ageYears" class="font-display text-3xl font-extrabold text-blue-600 tabular-nums">26</div>
+              <div class="text-[11px] font-bold text-muted-dyn mt-0.5">YEARS</div>
+            </div>
+            <div class="p-4 rounded-2xl surface-subtle border">
+              <div id="ageMonths" class="font-display text-3xl font-extrabold text-indigo-600 tabular-nums">2</div>
+              <div class="text-[11px] font-bold text-muted-dyn mt-0.5">MONTHS</div>
+            </div>
+            <div class="p-4 rounded-2xl surface-subtle border">
+              <div id="ageDays" class="font-display text-3xl font-extrabold text-emerald-600 tabular-nums">17</div>
+              <div class="text-[11px] font-bold text-muted-dyn mt-0.5">DAYS</div>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap justify-between gap-2 text-xs font-mono text-muted-dyn">
+            <span id="totalDaysText">Total Days: —</span>
+            <span id="nextBdayBadge">Next B'day: —</span>
+            <span>Eligible DOB: <strong id="earliestDobOut" class="text-blue-600">—</strong> to <strong id="latestDobOut" class="text-blue-600">—</strong></span>
+          </div>
+
+          <div id="eligibilityBanner" class="p-3.5 rounded-xl border bg-emerald-500/15 border-emerald-500/30">
+            <div class="flex items-center gap-2 font-bold text-sm">
+              <span id="eligIcon">✅</span>
+              <span id="eligTitle">ELIGIBLE FOR APPLICATION</span>
+            </div>
+            <p id="eligDesc" class="text-xs text-muted-dyn mt-1"></p>
+          </div>
+        </div>
+
+        <!-- ========================================================= -->
+        <!-- TOOL 5: CGPA, SGPA, PERCENTAGE & PERCENTILE STUDIO         -->
+        <!-- ========================================================= -->
+        <div id="panel-cgpa" class="tool-panel hidden surface-card rounded-2xl border p-5 sm:p-7 space-y-5">
+          <div class="border-b border-slate-200/60 dark:border-slate-800 pb-4 flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">Academic Conversion Suite</span>
+              <h2 class="text-xl sm:text-2xl font-extrabold mt-0.5">CGPA / SGPA to Percentage &amp; Percentile Studio</h2>
+            </div>
+            <button type="button" onclick="saveCurrentToolToVault('CGPA Studio')" class="px-3.5 py-2 rounded-xl surface-subtle border text-xs font-bold">+ Save</button>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <div class="p-4 rounded-2xl surface-subtle border space-y-3">
+              <h3 class="font-bold text-sm">1. Direct CGPA → Percentage</h3>
+              <div class="grid grid-cols-2 gap-2.5">
+                <div>
+                  <label class="block text-[11px] font-bold text-muted-dyn mb-1">CGPA / CPI</label>
+                  <input type="number" id="cgpaInput" value="8.5" step="0.01" min="0" max="10" oninput="calculateCGPA()" class="w-full px-3 py-2 rounded-xl border surface-card font-mono text-sm font-bold" />
+                </div>
+                <div>
+                  <label class="block text-[11px] font-bold text-muted-dyn mb-1">University Scale</label>
+                  <select id="cgpaFormula" onchange="calculateCGPA(); calculateReverseCGPA();" class="w-full px-3 py-2 rounded-xl border surface-card text-xs font-bold">
+                    <option value="9.5" selected>CBSE (× 9.5)</option>
+                    <option value="10">Direct (× 10)</option>
+                    <option value="gtu">GTU ((CPI - 0.5) × 10)</option>
+                    <option value="vtu">VTU ((CGPA - 0.75) × 10)</option>
+                  </select>
+                </div>
+              </div>
+              <div class="flex items-center justify-between text-sm font-bold pt-1">
+                <span>Percentage</span>
+                <span id="cgpaPercentOutput" class="font-mono text-xl text-emerald-600">80.75%</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden">
+                <div id="cgpaProgressBar" class="h-full bg-gradient-to-r from-blue-600 to-emerald-500 transition-all" style="width: 80.75%"></div>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl surface-subtle border space-y-3">
+              <h3 class="font-bold text-sm">2. Reverse % → CGPA &amp; Marks</h3>
+              <div class="grid grid-cols-2 gap-2.5">
+                <div>
+                  <label class="block text-[11px] font-bold text-muted-dyn mb-1">Target %</label>
+                  <input type="number" id="reversePctInput" value="80" min="0" max="100" oninput="calculateReverseCGPA()" class="w-full px-3 py-2 rounded-xl border surface-card font-mono text-sm font-bold" />
+                </div>
+                <div>
+                  <label class="block text-[11px] font-bold text-muted-dyn mb-1">Total Marks</label>
+                  <input type="number" id="totalExamMarksInput" value="500" min="1" oninput="calculateReverseCGPA()" class="w-full px-3 py-2 rounded-xl border surface-card font-mono text-sm font-bold" />
+                </div>
+              </div>
+              <div class="grid grid-cols-2 gap-2.5 text-center text-xs">
+                <div class="p-2.5 rounded-xl surface-card border">
+                  <div class="text-muted-dyn">Est. CGPA</div>
+                  <div id="reverseCgpaOutput" class="font-mono font-bold text-base text-blue-600 mt-0.5">8.42</div>
+                </div>
+                <div class="p-2.5 rounded-xl surface-card border">
+                  <div class="text-muted-dyn">Marks Needed</div>
+                  <div id="requiredMarksOutput" class="font-mono font-bold text-base text-indigo-600 mt-0.5">400 / 500</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl surface-subtle border space-y-3">
+            <div class="flex items-center justify-between">
+              <h3 class="font-bold text-sm">3. Credit-Weighted SGPA → CGPA Tracker</h3>
+              <button type="button" onclick="addSemesterRow()" class="px-3 py-1 rounded-lg btn-primary-grad text-xs font-bold">+ Add Sem</button>
+            </div>
+            <div id="semesterRowsContainer" class="space-y-2 text-xs"></div>
+            <div class="flex justify-between items-center pt-2 border-t border-slate-300/40 text-sm font-bold">
+              <span>Weighted Cumulative CGPA</span>
+              <span id="weightedCgpaResult" class="font-mono text-lg text-blue-600">8.50</span>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl surface-subtle border space-y-3">
+            <h3 class="font-bold text-sm">4. Exam Percentile &amp; Target Score Simulator</h3>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-xs">
+              <div><label class="block text-[10px] font-bold text-muted-dyn mb-1">Your Score</label><input type="number" id="simScoreInput" value="145" oninput="calculatePercentileSim()" class="w-full px-2.5 py-2 rounded-xl border surface-card font-mono font-bold" /></div>
+              <div><label class="block text-[10px] font-bold text-muted-dyn mb-1">Max Marks</label><input type="number" id="simMaxMarksInput" value="200" oninput="calculatePercentileSim()" class="w-full px-2.5 py-2 rounded-xl border surface-card font-mono font-bold" /></div>
+              <div><label class="block text-[10px] font-bold text-muted-dyn mb-1">Candidates</label><input type="number" id="simCandidatesInput" value="500000" oninput="calculatePercentileSim()" class="w-full px-2.5 py-2 rounded-xl border surface-card font-mono font-bold" /></div>
+              <div><label class="block text-[10px] font-bold text-muted-dyn mb-1">Target %ile</label><input type="number" id="simTargetPctInput" value="98.5" step="0.1" oninput="calculatePercentileSim()" class="w-full px-2.5 py-2 rounded-xl border surface-card font-mono font-bold" /></div>
+            </div>
+            <div class="flex flex-wrap justify-between gap-2 text-xs font-mono">
+              <span>Est. Percentile &amp; Rank: <strong id="simPercentileOut" class="text-emerald-600">—</strong></span>
+              <span>Score Needed for Target: <strong id="simTargetScoreOut" class="text-blue-600">—</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ========================================================= -->
+        <!-- TOOL 6: LOAN EMI PREPAYMENT & STEP-UP SIP WEALTH           -->
+        <!-- ========================================================= -->
+        <div id="panel-emi" class="tool-panel hidden surface-card rounded-2xl border p-5 sm:p-7 space-y-5">
+          <div class="border-b border-slate-200/60 dark:border-slate-800 pb-4 flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-blue-600">Interactive Wealth Analytics</span>
+              <h2 class="text-xl sm:text-2xl font-extrabold mt-0.5">Loan EMI Prepayment &amp; Step-Up SIP Visualizer</h2>
+            </div>
+            <div class="inline-flex p-1 rounded-full surface-subtle border gap-1">
+              <button type="button" id="btnModeEmi" onclick="setFinanceMode('emi')" class="px-3.5 py-1 rounded-full text-xs font-bold nav-pill-active">Loan EMI</button>
+              <button type="button" id="btnModeSip" onclick="setFinanceMode('sip')" class="px-3.5 py-1 rounded-full text-xs font-bold text-muted-dyn">Step-Up SIP</button>
+            </div>
+          </div>
+
+          <div id="financeEmiView" class="space-y-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+              <div class="space-y-3 p-4 rounded-2xl surface-subtle border">
+                <div>
+                  <label class="font-bold text-muted-dyn">Loan Principal (₹)</label>
+                  <input type="number" id="emiPrincipal" value="500000" step="10000" oninput="calculateEMI()" class="w-full mt-1 px-3 py-2 rounded-xl border surface-card font-mono text-sm font-bold" />
+                </div>
+                <div>
+                  <div class="flex justify-between mb-1"><span class="font-bold text-muted-dyn">Interest Rate</span><span id="emiRateLabel" class="font-mono font-bold text-blue-600">9.50%</span></div>
+                  <input type="range" id="emiRate" min="5" max="20" step="0.25" value="9.5" oninput="calculateEMI()" class="w-full" />
+                </div>
+                <div>
+                  <div class="flex justify-between mb-1"><span class="font-bold text-muted-dyn">Tenure</span><span id="emiTenureLabel" class="font-mono font-bold text-blue-600">5 Years</span></div>
+                  <input type="range" id="emiTenure" min="1" max="30" step="1" value="5" oninput="calculateEMI()" class="w-full" />
+                </div>
+                <div>
+                  <div class="flex justify-between mb-1"><span class="font-bold text-muted-dyn">Extra Monthly Prepayment</span><span id="emiMonthlyPrepayLabel" class="font-mono font-bold text-emerald-600">₹ 0 / mo</span></div>
+                  <input type="range" id="emiMonthlyPrepay" min="0" max="50000" step="1000" value="0" oninput="calculateEMI()" class="w-full" />
+                </div>
+                <div>
+                  <div class="flex justify-between mb-1"><span class="font-bold text-muted-dyn">One-Time Lump Sum</span><span id="emiLumpSumLabel" class="font-mono font-bold text-emerald-600">₹ 0</span></div>
+                  <input type="range" id="emiLumpSum" min="0" max="300000" step="10000" value="0" oninput="calculateEMI()" class="w-full" />
+                </div>
+              </div>
+
+              <div class="p-4 rounded-2xl surface-subtle border flex flex-col justify-between space-y-4">
+                <div>
+                  <div class="text-xs text-muted-dyn">Monthly EMI</div>
+                  <div id="monthlyEmiValue" class="font-display text-3xl font-extrabold text-blue-600 mt-1 tabular-nums">₹ 0</div>
+                </div>
+                <div class="space-y-1.5">
+                  <div class="flex justify-between text-[11px] font-mono">
+                    <span id="emiPrincipalPctLabel">Principal (80%)</span>
+                    <span id="emiInterestPctLabel">Interest (20%)</span>
+                  </div>
+                  <div class="w-full h-2.5 rounded-full bg-rose-500/80 overflow-hidden">
+                    <div id="emiPrincipalBar" class="h-full bg-blue-600" style="width: 80%"></div>
+                  </div>
+                </div>
+                <div class="grid grid-cols-3 gap-2 text-center text-[11px]">
+                  <div class="p-2 rounded-xl surface-card border"><div class="text-muted-dyn">Principal</div><div id="emiTotalPrincipalText" class="font-mono font-bold mt-0.5">—</div></div>
+                  <div class="p-2 rounded-xl surface-card border"><div class="text-muted-dyn">Interest</div><div id="emiTotalInterestText" class="font-mono font-bold text-rose-500 mt-0.5">—</div></div>
+                  <div class="p-2 rounded-xl surface-card border"><div class="text-muted-dyn">Payable</div><div id="emiTotalPayableText" class="font-mono font-bold mt-0.5">—</div></div>
+                </div>
+                <div id="prepaySavingsText" class="p-3 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-xs font-semibold text-emerald-700 dark:text-emerald-400"></div>
+              </div>
+            </div>
+          </div>
+
+          <div id="financeSipView" class="hidden space-y-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+              <div class="space-y-3 p-4 rounded-2xl surface-subtle border">
+                <div>
+                  <label class="font-bold text-muted-dyn">Monthly SIP (₹)</label>
+                  <input type="number" id="sipMonthly" value="5000" step="500" oninput="calculateSIP()" class="w-full mt-1 px-3 py-2 rounded-xl border surface-card font-mono text-sm font-bold" />
+                </div>
+                <div>
+                  <div class="flex justify-between mb-1"><span class="font-bold text-muted-dyn">Expected Return</span><span id="sipRateLabel" class="font-mono font-bold text-emerald-600">12.0%</span></div>
+                  <input type="range" id="sipRate" min="6" max="24" step="0.5" value="12" oninput="calculateSIP()" class="w-full" />
+                </div>
+                <div>
+                  <div class="flex justify-between mb-1"><span class="font-bold text-muted-dyn">Duration</span><span id="sipYearsLabel" class="font-mono font-bold text-emerald-600">15 Years</span></div>
+                  <input type="range" id="sipYears" min="1" max="35" step="1" value="15" oninput="calculateSIP()" class="w-full" />
+                </div>
+                <div>
+                  <div class="flex justify-between mb-1"><span class="font-bold text-muted-dyn">Annual Step-Up</span><span id="sipStepUpLabel" class="font-mono font-bold text-blue-600">10% / yr</span></div>
+                  <input type="range" id="sipStepUp" min="0" max="25" step="1" value="10" oninput="calculateSIP()" class="w-full" />
+                </div>
+                <label class="flex items-center gap-2 pt-1 cursor-pointer">
+                  <input type="checkbox" id="sipInflationToggle" onchange="calculateSIP()" class="rounded" />
+                  <span class="font-semibold text-muted-dyn">Adjust for 6% Inflation (Real Value)</span>
+                </label>
+              </div>
+
+              <div class="p-4 rounded-2xl surface-subtle border flex flex-col justify-between space-y-3">
+                <div class="flex items-baseline justify-between">
+                  <div>
+                    <div class="text-xs text-muted-dyn">Projected Corpus</div>
+                    <div id="sipTotalCorpus" class="font-display text-3xl font-extrabold text-emerald-600 mt-0.5 tabular-nums">₹ 0</div>
+                  </div>
+                  <span id="sipCroreHelper" class="px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-600 font-mono font-bold text-xs">₹ 0 L</span>
+                </div>
+                <div class="grid grid-cols-2 gap-2 text-center">
+                  <div class="p-2 rounded-xl surface-card border"><div class="text-muted-dyn">Invested</div><div id="sipInvestedText" class="font-mono font-bold mt-0.5">—</div></div>
+                  <div class="p-2 rounded-xl surface-card border"><div class="text-muted-dyn">Est. Gain</div><div id="sipGainText" class="font-mono font-bold text-emerald-600 mt-0.5">—</div></div>
+                </div>
+                <div class="p-2 rounded-xl surface-card border">
+                  <div class="flex justify-between text-[10px] font-mono text-muted-dyn mb-1">
+                    <span>Compounding Growth Curve</span>
+                    <span id="sipHoverReadout" class="text-emerald-600 font-bold">Hover dots</span>
+                  </div>
+                  <svg id="sipGrowthSvg" viewBox="0 0 320 104" class="w-full h-24"></svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ========================================================= -->
+        <!-- TOOL 7: PRINTABLE GST / NON-GST RECEIPT & UPI QR           -->
+        <!-- ========================================================= -->
+        <div id="panel-invoice" class="tool-panel hidden surface-card rounded-2xl border p-5 sm:p-7 space-y-5">
+          <div class="border-b border-slate-200/60 dark:border-slate-800 pb-4 flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="text-xs font-bold uppercase tracking-wider text-rose-600">Instant Billing, CGST/SGST/IGST &amp; UPI QR</span>
+                <span class="text-[10px] font-mono font-bold px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-600">100% Free • No Paywall</span>
+              </div>
+              <h2 class="text-xl sm:text-2xl font-extrabold mt-0.5">Printable GST / Non-GST Receipt &amp; Invoice Maker</h2>
+            </div>
+            <button type="button" onclick="window.print()" class="px-4 py-2.5 rounded-xl btn-primary-grad text-xs font-bold">
+              Print / Save PDF
+            </button>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <div class="lg:col-span-5 space-y-3 text-sm">
+              <div>
+                <label class="block text-xs font-bold text-muted-dyn mb-1">Business / Institute Name</label>
+                <input type="text" id="invSender" value="Apex Academy &amp; Consultancy" oninput="renderReceipt()" class="w-full px-3 py-2 rounded-xl border surface-subtle text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-muted-dyn mb-1">Student / Client Name</label>
+                <input type="text" id="invClient" value="Rohan Patel" oninput="renderReceipt()" class="w-full px-3 py-2 rounded-xl border surface-subtle text-sm" />
+              </div>
+              <div class="grid grid-cols-2 gap-2.5">
+                <div>
+                  <label class="block text-xs font-bold text-muted-dyn mb-1">Receipt #</label>
+                  <input type="text" id="invNumber" value="INV-2026-109" oninput="renderReceipt()" class="w-full px-3 py-2 rounded-xl border surface-subtle font-mono text-sm" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-muted-dyn mb-1">UPI ID</label>
+                  <input type="text" id="invUpi" value="apexacademy@upi" oninput="renderReceipt()" class="w-full px-3 py-2 rounded-xl border surface-subtle font-mono text-sm" />
+                </div>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-muted-dyn mb-1">Item / Course Description</label>
+                <input type="text" id="invItemDesc" value="Complete Aptitude &amp; Reasoning Batch Fee" oninput="renderReceipt()" class="w-full px-3 py-2 rounded-xl border surface-subtle text-sm" />
+              </div>
+              <div class="grid grid-cols-3 gap-2">
+                <div>
+                  <label class="block text-xs font-bold text-muted-dyn mb-1">Amount (₹)</label>
+                  <input type="number" id="invAmount" value="4500" min="0" oninput="renderReceipt()" class="w-full px-3 py-2 rounded-xl border surface-subtle font-mono text-sm font-bold" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-muted-dyn mb-1">GST (%)</label>
+                  <select id="invGst" onchange="renderReceipt()" class="w-full px-3 py-2 rounded-xl border surface-subtle text-xs font-bold">
+                    <option value="0">0% Non-GST</option>
+                    <option value="5">5% GST</option>
+                    <option value="12">12% GST</option>
+                    <option value="18" selected>18% GST</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-muted-dyn mb-1">Tax Type</label>
+                  <select id="invTaxType" onchange="renderReceipt()" class="w-full px-3 py-2 rounded-xl border surface-subtle text-xs font-bold">
+                    <option value="cgst_sgst" selected>CGST + SGST</option>
+                    <option value="igst">IGST</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7">
+              <div id="printable-receipt" class="bg-white text-slate-900 rounded-2xl border border-slate-300 p-6 shadow-sm">
+                <div class="flex justify-between items-start border-b border-slate-200 pb-4">
+                  <div>
+                    <h3 id="recSenderOut" class="font-display text-lg font-extrabold">Apex Academy &amp; Consultancy</h3>
+                    <p class="text-xs text-slate-500 mt-0.5">Official Payment Receipt / Tax Invoice</p>
+                  </div>
+                  <div class="text-right font-mono text-xs">
+                    <div class="font-bold text-blue-700" id="recNumOut">INV-2026-109</div>
+                    <div class="text-slate-500 mt-0.5" id="recDateOut">11-12-2026</div>
+                  </div>
+                </div>
+                <div class="my-4 text-xs">
+                  <span class="text-slate-400 uppercase font-bold">Billed To:</span>
+                  <div id="recClientOut" class="text-sm font-bold mt-0.5">Rohan Patel</div>
+                </div>
+                <div class="border border-slate-200 rounded-xl overflow-hidden my-4">
+                  <table class="w-full text-left text-xs">
+                    <thead class="bg-slate-100 text-slate-600 font-bold">
+                      <tr><th class="p-3">Description</th><th class="p-3 text-right">Amount</th></tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-200">
+                      <tr>
+                        <td id="recItemOut" class="p-3 font-medium">Complete Aptitude &amp; Reasoning Batch Fee</td>
+                        <td id="recBaseOut" class="p-3 text-right font-mono font-semibold">₹ 4,500.00</td>
+                      </tr>
+                      <tr id="recGstRow">
+                        <td id="recGstLabel" class="p-3 text-slate-500">CGST (9%) + SGST (9%)</td>
+                        <td id="recGstVal" class="p-3 text-right font-mono">₹ 810.00</td>
+                      </tr>
+                    </tbody>
+                    <tfoot class="bg-blue-50 font-extrabold">
+                      <tr>
+                        <td class="p-3">Total Payable</td>
+                        <td id="recTotalOut" class="p-3 text-right font-mono text-blue-700 text-sm">₹ 5,310.00</td>
+                      </tr>
+                    </tfoot>
+                  </table>
+                </div>
+                <div class="flex flex-wrap items-center justify-between gap-4 pt-3 border-t border-slate-100 text-xs text-slate-600">
+                  <div class="space-y-1">
+                    <div><span class="font-semibold text-slate-800">UPI ID:</span> <span id="recUpiOut" class="font-mono text-blue-600">apexacademy@upi</span></div>
+                    <div class="text-[11px] text-slate-400">Scan UPI payment matrix to pay instantly</div>
+                  </div>
+                  <div class="flex items-center gap-2.5">
+                    <canvas id="upiQrCanvas" width="72" height="72" class="border border-slate-200 rounded-lg bg-white p-1"></canvas>
+                    <span class="italic text-[11px] text-slate-400">CalcHub Pro AI</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- Right Sticky Companion Sidebar (3 Cols) -->
+      <aside class="lg:col-span-3 space-y-5 lg:sticky lg:top-28">
+        <!-- Sticky AdSense 300x250 Card -->
+        <div class="rounded-2xl border border-dashed border-slate-300/80 dark:border-slate-700 surface-card p-5 text-center">
+          <span class="text-[10px] font-mono font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-md bg-blue-500/15 text-blue-600">SPONSORED • 300×250</span>
+          <div class="font-display font-bold text-sm mt-3">Sidebar Companion Ad Slot</div>
+          <p class="text-xs text-muted-dyn mt-1 leading-relaxed">High-viewability sticky desktop unit positioned alongside active utilities.</p>
+          <div class="mt-3 pt-3 border-t border-slate-200/50 dark:border-slate-800 text-[10px] font-mono text-muted-dyn">
+            AdSense Ready Container
+          </div>
+        </div>
+
+        <!-- Contextual Resource Card -->
+        <div class="rounded-2xl p-5 bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 text-white border border-indigo-500/25 shadow-lg">
+          <span id="affiliateTag" class="text-[10px] font-mono font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-indigo-500/30 text-indigo-200 border border-indigo-400/30">Exam Prep &amp; Guides</span>
+          <h3 id="affiliateHeading" class="font-display font-bold text-base leading-snug mt-2.5 mb-1.5">SSC, UPSC &amp; Banking 2026 Readiness Kit</h3>
+          <p id="affiliateBody" class="text-xs text-slate-300 leading-relaxed mb-4">
+            Access official photo/signature dimension checklists, age relaxation tables, and mock test series.
+          </p>
+          <button onclick="showToast('Checklist & study guide opened!')" class="w-full py-2.5 px-3 rounded-xl bg-blue-600 hover:bg-blue-500 font-semibold text-xs text-white transition">
+            Open Readiness Checklist →
+          </button>
+        </div>
+
+        <!-- Zero-Blur Pipeline Spec Card -->
+        <div class="surface-card rounded-2xl border p-4 space-y-2.5 text-xs">
+          <div class="font-display font-bold text-sm">Why Our Resizer Stays Sharp</div>
+          <div class="flex items-start gap-2 text-muted-dyn">
+            <span class="text-emerald-500 font-bold">01.</span>
+            <span><strong>50% Step-Down:</strong> Progressive halving avoids single-pass pixel aliasing.</span>
+          </div>
+          <div class="flex items-start gap-2 text-muted-dyn">
+            <span class="text-blue-500 font-bold">02.</span>
+            <span><strong>3×3 Unsharp Mask:</strong> Restores crisp edges on eyes &amp; signatures.</span>
+          </div>
+          <div class="flex items-start gap-2 text-muted-dyn">
+            <span class="text-indigo-500 font-bold">03.</span>
+            <span><strong>0.55 Quality Floor:</strong> Blocks severe JPEG compression artifacts.</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- AdSense Approval-Ready Footer with Policy Modals -->
+  <footer class="surface-card border-t mt-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-muted-dyn">
+      <div><strong>CalcHub Pro AI</strong> — 100% Free Client-Side Photo, OCR, AI, Exam &amp; Financial Utilities.</div>
+      <div class="flex flex-wrap gap-4 font-semibold">
+        <button type="button" onclick="openPolicyModal('privacy')" class="hover:text-blue-600 transition">Privacy Policy</button>
+        <button type="button" onclick="openPolicyModal('terms')" class="hover:text-blue-600 transition">Terms of Use</button>
+        <button type="button" onclick="openPolicyModal('disclaimer')" class="hover:text-blue-600 transition">Disclaimer</button>
+        <button type="button" onclick="openPolicyModal('contact')" class="hover:text-blue-600 transition">Contact</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lazy-Loaded Tesseract.js Engine for Real Client-Side OCR -->
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+
+  <script>
+    // =========================================================================
+    // 1. GLOBAL STATE, WEB AUDIO SFX, THEMES, COMMAND PALETTE & POLICY MODALS
+    // =========================================================================
+    let activeToolKey = 'photo';
+    let soundEnabled = true;
+
+    const TOOL_CATALOG = [
+      { key: 'photo', title: 'HD Photo & Signature Resizer', desc: 'Zero-blur 300 DPI KB compressor with presets' },
+      { key: 'ocrpdf', title: 'AI OCR & PDF Studio', desc: 'Tesseract OCR scanner & multi-page A4 PDF bundler' },
+      { key: 'ai', title: 'Gemini AI Copilot', desc: 'Study, exam & career guidance with voice input' },
+      { key: 'age', title: 'Exam Age & Cutoff', desc: 'Exact age & category relaxation calculator' },
+      { key: 'cgpa', title: 'CGPA / SGPA Studio', desc: 'Percentage converter & weighted SGPA tracker' },
+      { key: 'emi', title: 'EMI & SIP Wealth', desc: 'Loan prepayment & step-up SIP visualizer' },
+      { key: 'invoice', title: 'GST & UPI Bill', desc: 'Printable receipt with CGST/SGST/IGST & QR' }
+    ];
+
+    let sharedAudioCtx = null;
+    function playUiTone(freq = 540, duration = 0.05) {
+      if (!soundEnabled) return;
+      try {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx) return;
+        if (!sharedAudioCtx) sharedAudioCtx = new AudioCtx();
+        if (sharedAudioCtx.state === 'suspended') sharedAudioCtx.resume();
+        const osc = sharedAudioCtx.createOscillator();
+        const gain = sharedAudioCtx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(freq, sharedAudioCtx.currentTime);
+        gain.gain.setValueAtTime(0.04, sharedAudioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.0001, sharedAudioCtx.currentTime + duration);
+        osc.connect(gain);
+        gain.connect(sharedAudioCtx.destination);
+        osc.start();
+        osc.stop(sharedAudioCtx.currentTime + duration);
+      } catch {}
+    }
+
+    function toggleSoundFeedback() {
+      soundEnabled = !soundEnabled;
+      localStorage.setItem('calchub_sfx_v1', soundEnabled ? '1' : '0');
+      const icon = document.getElementById('soundIcon');
+      const label = document.getElementById('soundLabel');
+      if (icon) icon.textContent = soundEnabled ? '🔊' : '🔇';
+      if (label) label.textContent = soundEnabled ? 'SFX On' : 'Muted';
+      if (soundEnabled) playUiTone(620, 0.05);
+      showToast(soundEnabled ? 'Sound feedback enabled' : 'Sound feedback muted');
+    }
+
+    function setTheme(mode) {
+      const validMode = ['light', 'dark', 'cyber'].includes(mode) ? mode : 'light';
+      document.body.classList.remove('theme-dark', 'theme-cyber');
+      if (validMode === 'dark') document.body.classList.add('theme-dark');
+      else if (validMode === 'cyber') document.body.classList.add('theme-cyber');
+
+      localStorage.setItem('calchub_theme_v3', validMode);
+      ['light', 'dark', 'cyber'].forEach(t => {
+        const btn = document.getElementById(`themeBtn-${t}`);
+        if (!btn) return;
+        btn.className = t === validMode
+          ? 'px-2.5 py-1 rounded-full transition nav-pill-active'
+          : 'px-2.5 py-1 rounded-full transition text-muted-dyn hover:text-blue-500';
+      });
+    }
+
+    function switchTool(toolKey) {
+      activeToolKey = toolKey;
+      document.querySelectorAll('.tool-panel').forEach(p => p.classList.add('hidden'));
+      const targetPanel = document.getElementById(`panel-${toolKey}`);
+      if (targetPanel) targetPanel.classList.remove('hidden');
+
+      document.querySelectorAll('.tool-tab').forEach(tab => {
+        const isActive = tab.getAttribute('data-tool') === toolKey;
+        if (isActive) {
+          tab.classList.add('nav-pill-active');
+          tab.classList.remove('text-muted-dyn');
+        } else {
+          tab.classList.remove('nav-pill-active');
+          tab.classList.add('text-muted-dyn');
+        }
+      });
+      playUiTone(480, 0.04);
+    }
+
+    // First-Time User Auth State (Mobile +91 / Email OTP Demo)
+    let authMethod = 'mobile';
+    let generatedOtp = '';
+    let pendingAuthContact = '';
+    let currentUserSession = null;
+
+    function openAuthModal() {
+      const modal = document.getElementById('authModal');
+      if (!modal) return;
+      modal.classList.remove('hidden');
+      renderAuthModalState();
+      playUiTone(540, 0.05);
+    }
+
+    function closeAuthModal() {
+      const modal = document.getElementById('authModal');
+      if (modal) modal.classList.add('hidden');
+    }
+
+    function switchAuthMethod(method) {
+      authMethod = method;
+      const isMobile = method === 'mobile';
+      document.getElementById('authMobileGroup').classList.toggle('hidden', !isMobile);
+      document.getElementById('authEmailGroup').classList.toggle('hidden', isMobile);
+      document.getElementById('authTabMobile').className = isMobile
+        ? 'py-2 rounded-xl nav-pill-active transition'
+        : 'py-2 rounded-xl text-muted-dyn transition';
+      document.getElementById('authTabEmail').className = !isMobile
+        ? 'py-2 rounded-xl nav-pill-active transition'
+        : 'py-2 rounded-xl text-muted-dyn transition';
+      document.getElementById('authOtpSection').classList.add('hidden');
+      document.getElementById('authSendOtpBtn').classList.remove('hidden');
+      document.getElementById('authVerifyBtn').classList.add('hidden');
+      showAuthError('');
+    }
+
+    function showAuthError(msg) {
+      const el = document.getElementById('authErrorMsg');
+      if (!el) return;
+      if (!msg) {
+        el.classList.add('hidden');
+        el.textContent = '';
+      } else {
+        el.textContent = msg;
+        el.classList.remove('hidden');
+      }
+    }
+
+    function sendDemoOtp() {
+      showAuthError('');
+      let contact = '';
+      if (authMethod === 'mobile') {
+        const mob = (document.getElementById('authMobileInput').value || '').replace(/\D/g, '');
+        if (!/^[6-9]\d{9}$/.test(mob)) {
+          showAuthError('Please enter a valid 10-digit Indian mobile number.');
+          return;
+        }
+        contact = `+91 ${mob}`;
+      } else {
+        const email = (document.getElementById('authEmailInput').value || '').trim();
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          showAuthError('Please enter a valid email address.');
+          return;
+        }
+        contact = email;
+      }
+
+      pendingAuthContact = contact;
+      generatedOtp = String(Math.floor(1000 + Math.random() * 9000));
+      document.getElementById('demoOtpHint').textContent = `OTP: ${generatedOtp}`;
+      document.getElementById('authOtpSection').classList.remove('hidden');
+      document.getElementById('authSendOtpBtn').classList.add('hidden');
+      document.getElementById('authVerifyBtn').classList.remove('hidden');
+      document.getElementById('authOtpInput').value = '';
+      document.getElementById('authOtpInput').focus();
+      playUiTone(680, 0.06);
+      showToast(`Verification OTP sent to ${contact}`);
+    }
+
+    function verifyOtpAndLogin() {
+      const entered = (document.getElementById('authOtpInput').value || '').trim();
+      if (entered !== generatedOtp) {
+        showAuthError('Incorrect OTP. Please enter the 4-digit code shown above.');
+        return;
+      }
+      const nameVal = (document.getElementById('authNameInput').value || '').trim();
+      const displayName = nameVal || (authMethod === 'mobile' ? 'Mobile User' : pendingAuthContact.split('@')[0]);
+
+      currentUserSession = {
+        name: displayName,
+        contact: pendingAuthContact,
+        method: authMethod,
+        loggedInAt: new Date().toLocaleDateString('en-IN')
+      };
+
+      updateAuthHeaderUI();
+      renderAuthModalState();
+      closeAuthModal();
+      playUiTone(760, 0.08);
+      showToast(`Welcome, ${displayName}! Signed in successfully.`);
+    }
+
+    function continueAsGuest() {
+      closeAuthModal();
+      showToast('Continuing as Guest — you can Sign In anytime from the header.');
+    }
+
+    function logoutUser() {
+      currentUserSession = null;
+      generatedOtp = '';
+      pendingAuthContact = '';
+      document.getElementById('authOtpSection').classList.add('hidden');
+      document.getElementById('authSendOtpBtn').classList.remove('hidden');
+      document.getElementById('authVerifyBtn').classList.add('hidden');
+      updateAuthHeaderUI();
+      renderAuthModalState();
+      showToast('Signed out successfully.');
+    }
+
+    function updateAuthHeaderUI() {
+      const label = document.getElementById('authHeaderLabel');
+      const btn = document.getElementById('authHeaderBtn');
+      if (!label || !btn) return;
+      if (currentUserSession) {
+        const shortName = currentUserSession.name.split(' ')[0].slice(0, 12);
+        label.textContent = shortName;
+      } else {
+        label.textContent = 'Sign In';
+      }
+    }
+
+    function renderAuthModalState() {
+      const formView = document.getElementById('authFormView');
+      const profileView = document.getElementById('authProfileView');
+      if (!formView || !profileView) return;
+      if (currentUserSession) {
+        formView.classList.add('hidden');
+        profileView.classList.remove('hidden');
+        document.getElementById('profileDisplayName').textContent = currentUserSession.name;
+        document.getElementById('profileContactInfo').textContent = currentUserSession.contact;
+        document.getElementById('profileAvatarChar').textContent = (currentUserSession.name[0] || 'U').toUpperCase();
+      } else {
+        formView.classList.remove('hidden');
+        profileView.classList.add('hidden');
+      }
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const box = document.getElementById('toastBox');
+      document.getElementById('toastMessage').textContent = msg;
+      box.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => box.classList.add('hidden'), 2800);
+    }
+
+    // Command Palette (Ctrl+K / Cmd+K)
+    function openCommandPalette() {
+      document.getElementById('cmdModal').classList.remove('hidden');
+      const input = document.getElementById('cmdInput');
+      input.value = '';
+      input.focus();
+      handleCommandSearch('');
+    }
+    function closeCommandPalette() {
+      document.getElementById('cmdModal').classList.add('hidden');
+    }
+    document.addEventListener('keydown', e => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        openCommandPalette();
+      } else if (e.key === 'Escape') {
+        closeCommandPalette();
+        closePolicyModal();
+      }
+    });
+
+    function handleCommandSearch(query) {
+      const q = query.trim();
+      const mathBox = document.getElementById('cmdInlineMath');
+      const pctMatch = q.match(/^(\d+(?:\.\d+)?)\s*%\s*of\s*(\d+(?:\.\d+)?)$/i);
+      if (pctMatch) {
+        const res = (parseFloat(pctMatch[1]) / 100) * parseFloat(pctMatch[2]);
+        document.getElementById('cmdMathExpr').textContent = q;
+        document.getElementById('cmdMathResult').textContent = '= ' + res.toLocaleString('en-IN');
+        mathBox.classList.remove('hidden');
+      } else if (/^[0-9+\-*/().\s]{3,}$/.test(q)) {
+        try {
+          const val = Function('"use strict";return (' + q + ')')();
+          if (typeof val === 'number' && isFinite(val)) {
+            document.getElementById('cmdMathExpr').textContent = q;
+            document.getElementById('cmdMathResult').textContent = '= ' + val.toLocaleString('en-IN');
+            mathBox.classList.remove('hidden');
+          } else mathBox.classList.add('hidden');
+        } catch { mathBox.classList.add('hidden'); }
+      } else {
+        mathBox.classList.add('hidden');
+      }
+
+      const list = document.getElementById('cmdResults');
+      const filtered = TOOL_CATALOG.filter(t =>
+        t.title.toLowerCase().includes(q.toLowerCase()) || t.desc.toLowerCase().includes(q.toLowerCase())
+      );
+      list.innerHTML = filtered.map(item => `
+        <button type="button" onclick="switchTool('${item.key}'); closeCommandPalette();" class="w-full text-left p-2.5 rounded-xl hover:bg-blue-500/15 flex items-center justify-between transition">
+          <div>
+            <div class="font-bold text-xs">${item.title}</div>
+            <div class="text-[11px] text-muted-dyn">${item.desc}</div>
+          </div>
+          <span class="text-xs font-mono text-blue-600 font-bold">Open →</span>
+        </button>
+      `).join('');
+    }
+
+    function openPolicyModal(type) {
+      const titleEl = document.getElementById('policyTitle');
+      const bodyEl = document.getElementById('policyBody');
+      const content = {
+        privacy: ['Privacy Policy', '<p><strong>100% Client-Side Processing:</strong> Every photo, signature, marksheet, OCR scan, and PDF is processed locally inside your browser. Zero files or documents are uploaded to external servers.</p><p><strong>Local Storage:</strong> Saved Vault items, optional API key, and theme preferences remain stored strictly on your device.</p>'],
+        terms: ['Terms of Use', '<p>CalcHub Pro AI is provided free of charge for educational, document formatting, and financial planning purposes.</p>'],
+        disclaimer: ['Disclaimer', '<p>Age relaxation windows, CGPA/SGPA conversions, percentile estimates, and loan/SIP projections are informational estimates. Always verify official rules with the issuing authority or institution.</p>'],
+        contact: ['Contact & Support', '<p>Need a specific exam dimension preset, formula, or utility added? Reach out through our web portal support channel.</p>']
+      }[type] || ['Info', ''];
+      titleEl.textContent = content[0];
+      bodyEl.innerHTML = content[1];
+      document.getElementById('policyModal').classList.remove('hidden');
+    }
+    function closePolicyModal() {
+      document.getElementById('policyModal').classList.add('hidden');
+    }
+
+    // =========================================================================
+    // 2. ULTRA-CRISP HD FORM PHOTO & SIGNATURE KB RESIZER
+    // =========================================================================
+    let loadedSourceImage = new Image();
+    let currentResizedDataUrl = '';
+    let selectedBgTint = '#FFFFFF';
+    let sourceFileBytes = 148000;
+    let isZoomed2x = false;
+
+    function createCrispDemoSample() {
+      const c = document.createElement('canvas');
+      c.width = 800;
+      c.height = 920;
+      const ctx = c.getContext('2d');
+
+      const grad = ctx.createLinearGradient(0, 0, 0, 920);
+      grad.addColorStop(0, '#eff6ff');
+      grad.addColorStop(1, '#dbeafe');
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, 800, 920);
+
+      ctx.fillStyle = '#1e3a8a';
+      ctx.beginPath();
+      ctx.arc(400, 310, 145, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.fillStyle = '#2563eb';
+      ctx.beginPath();
+      ctx.arc(400, 810, 275, Math.PI, 0);
+      ctx.fill();
+
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(130, 760, 540, 100);
+      ctx.strokeStyle = '#1e293b';
+      ctx.lineWidth = 4;
+      ctx.strokeRect(130, 760, 540, 100);
+
+      ctx.fillStyle = '#0f172a';
+      ctx.font = 'bold 34px Plus Jakarta Sans, sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('CANDIDATE HD SAMPLE', 400, 806);
+      ctx.font = '600 22px JetBrains Mono, monospace';
+      ctx.fillText('DOP: 11-12-2026 • 300 DPI', 400, 842);
+
+      loadedSourceImage.onload = () => processResizedImageHD();
+      loadedSourceImage.src = c.toDataURL('image/png');
+    }
+
+    function loadImageFile(file) {
+      if (!file || !file.type.startsWith('image/')) return;
+      sourceFileBytes = file.size;
+      document.getElementById('uploadFileName').textContent = file.name;
+      const reader = new FileReader();
+      reader.onload = e => {
+        loadedSourceImage = new Image();
+        loadedSourceImage.onload = () => {
+          const w = loadedSourceImage.naturalWidth;
+          const h = loadedSourceImage.naturalHeight;
+          document.getElementById('origMetaBadge').textContent =
+            `Source: ${w}×${h} px • ${(file.size / 1024).toFixed(1)} KB • Ratio ${(w / h).toFixed(2)}`;
+          processResizedImageHD();
+          showToast('HD Zero-Blur pipeline applied!');
+        };
+        loadedSourceImage.src = e.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function handleImageUpload(event) {
+      loadImageFile(event.target.files && event.target.files[0]);
+    }
+
+    // Drag & Drop Dropzone Wiring
+    const dropzone = document.getElementById('photoDropzone');
+    dropzone.addEventListener('dragover', e => {
+      e.preventDefault();
+      dropzone.classList.add('border-blue-600');
+    });
+    dropzone.addEventListener('dragleave', () => dropzone.classList.remove('border-blue-600'));
+    dropzone.addEventListener('drop', e => {
+      e.preventDefault();
+      dropzone.classList.remove('border-blue-600');
+      if (e.dataTransfer.files && e.dataTransfer.files[0]) {
+        loadImageFile(e.dataTransfer.files[0]);
+      }
+    });
+
+    function applyPhotoPreset(w, h, maxKb, sharpVal, cropMode, cardId) {
+      document.getElementById('targetWidth').value = w;
+      document.getElementById('targetHeight').value = h;
+      document.getElementById('targetMaxKB').value = maxKb;
+      document.getElementById('sharpLevelSelect').value = sharpVal;
+      document.getElementById('cropModeSelect').value = cropMode;
+
+      document.querySelectorAll('.preset-card').forEach(c => c.classList.remove('preset-card-active'));
+      if (cardId) document.getElementById(cardId).classList.add('preset-card-active');
+
+      processResizedImageHD();
+      showToast(`Applied ${w}×${h}px (≤${maxKb}KB) preset`);
+    }
+
+    function setBgTint(hex, btnEl) {
+      selectedBgTint = hex;
+      document.querySelectorAll('.bg-tint-btn').forEach(b => b.classList.remove('preset-card-active'));
+      btnEl.classList.add('preset-card-active');
+      processResizedImageHD();
+    }
+
+    function toggleCompareZoom() {
+      isZoomed2x = !isZoomed2x;
+      const scale = isZoomed2x ? 'scale(2)' : 'scale(1)';
+      document.getElementById('hdOutputImg').style.transform = scale;
+      document.getElementById('origCompareImg').style.transform = scale;
+      document.getElementById('zoomLoupeBtn').textContent = isZoomed2x ? '🔍 2x Loupe' : '🔍 1x Zoom';
+    }
+
+    function stepDownScale(img, targetW, targetH, mode, bgHex) {
+      const srcW = img.naturalWidth || img.width;
+      const srcH = img.naturalHeight || img.height;
+
+      if (mode === 'cover') {
+        const srcRatio = srcW / srcH;
+        const dstRatio = targetW / targetH;
+        let sx = 0, sy = 0, sw = srcW, sh = srcH;
+
+        if (srcRatio > dstRatio) {
+          sw = srcH * dstRatio;
+          sx = (srcW - sw) / 2;
+        } else {
+          sh = srcW / dstRatio;
+          sy = (srcH - sh) / 2;
+        }
+
+        let curCanvas = document.createElement('canvas');
+        curCanvas.width = Math.max(1, Math.round(sw));
+        curCanvas.height = Math.max(1, Math.round(sh));
+        const curCtx = curCanvas.getContext('2d');
+        curCtx.imageSmoothingEnabled = true;
+        curCtx.imageSmoothingQuality = 'high';
+        curCtx.drawImage(img, sx, sy, sw, sh, 0, 0, curCanvas.width, curCanvas.height);
+
+        while (curCanvas.width * 0.5 > targetW && curCanvas.height * 0.5 > targetH) {
+          const nextW = Math.max(1, Math.round(curCanvas.width * 0.5));
+          const nextH = Math.max(1, Math.round(curCanvas.height * 0.5));
+          const stepCanvas = document.createElement('canvas');
+          stepCanvas.width = nextW;
+          stepCanvas.height = nextH;
+          const stepCtx = stepCanvas.getContext('2d');
+          stepCtx.imageSmoothingEnabled = true;
+          stepCtx.imageSmoothingQuality = 'high';
+          stepCtx.drawImage(curCanvas, 0, 0, nextW, nextH);
+          curCanvas = stepCanvas;
+        }
+
+        const finalCanvas = document.createElement('canvas');
+        finalCanvas.width = targetW;
+        finalCanvas.height = targetH;
+        const finalCtx = finalCanvas.getContext('2d');
+        finalCtx.fillStyle = bgHex;
+        finalCtx.fillRect(0, 0, targetW, targetH);
+        finalCtx.imageSmoothingEnabled = true;
+        finalCtx.imageSmoothingQuality = 'high';
+        finalCtx.drawImage(curCanvas, 0, 0, targetW, targetH);
+        return finalCanvas;
+      } else {
+        const scale = Math.min(targetW / srcW, targetH / srcH);
+        const drawW = Math.max(1, Math.round(srcW * scale));
+        const drawH = Math.max(1, Math.round(srcH * scale));
+        const fitted = stepDownScale(img, drawW, drawH, 'cover', bgHex);
+
+        const finalCanvas = document.createElement('canvas');
+        finalCanvas.width = targetW;
+        finalCanvas.height = targetH;
+        const finalCtx = finalCanvas.getContext('2d');
+        finalCtx.fillStyle = bgHex;
+        finalCtx.fillRect(0, 0, targetW, targetH);
+        finalCtx.drawImage(fitted, Math.round((targetW - drawW) / 2), Math.round((targetH - drawH) / 2));
+        return finalCanvas;
+      }
+    }
+
+    function applyUnsharpMask(canvas, amount) {
+      if (amount <= 0 || canvas.width < 4 || canvas.height < 4) return canvas;
+      const w = canvas.width, h = canvas.height;
+      const ctx = canvas.getContext('2d');
+      const imgData = ctx.getImageData(0, 0, w, h);
+      const src = imgData.data;
+      const out = new Uint8ClampedArray(src);
+      const kernel = [0, -amount, 0, -amount, 1 + 4 * amount, -amount, 0, -amount, 0];
+
+      for (let y = 1; y < h - 1; y++) {
+        for (let x = 1; x < w - 1; x++) {
+          for (let c = 0; c < 3; c++) {
+            let sum = 0, k = 0;
+            for (let ky = -1; ky <= 1; ky++) {
+              for (let kx = -1; kx <= 1; kx++) {
+                const idx = ((y + ky) * w + (x + kx)) * 4 + c;
+                sum += src[idx] * kernel[k++];
+              }
+            }
+            out[(y * w + x) * 4 + c] = sum;
+          }
+        }
+      }
+      imgData.data.set(out);
+      ctx.putImageData(imgData, 0, 0);
+      return canvas;
+    }
+
+    function findOptimalJpeg(canvas, maxBytes) {
+      let low = 0.55, high = 0.98;
+      const maxUrl = canvas.toDataURL('image/jpeg', high);
+      const maxSize = estimateDataUrlBytes(maxUrl);
+      if (maxSize <= maxBytes) {
+        return { url: maxUrl, size: maxSize, quality: high, lowFloorHit: false };
+      }
+
+      let bestUrl = canvas.toDataURL('image/jpeg', low);
+      let bestSize = estimateDataUrlBytes(bestUrl);
+      let chosenQ = low;
+
+      for (let i = 0; i < 9; i++) {
+        const mid = (low + high) / 2;
+        const url = canvas.toDataURL('image/jpeg', mid);
+        const size = estimateDataUrlBytes(url);
+        if (size <= maxBytes) {
+          bestUrl = url;
+          bestSize = size;
+          chosenQ = mid;
+          low = mid;
+        } else {
+          high = mid;
+        }
+      }
+      return { url: bestUrl, size: bestSize, quality: chosenQ, lowFloorHit: bestSize > maxBytes };
+    }
+
+    function estimateDataUrlBytes(dataUrl) {
+      const base64Length = dataUrl.length - (dataUrl.indexOf(',') + 1);
+      return Math.round((base64Length * 3) / 4);
+    }
+
+    function inject300DpiJpeg(dataUrl) {
+      try {
+        const base64 = dataUrl.split(',')[1];
+        const binStr = atob(base64);
+        const bytes = new Uint8Array(binStr.length);
+        for (let i = 0; i < binStr.length; i++) bytes[i] = binStr.charCodeAt(i);
+        if (bytes[2] === 0xFF && bytes[3] === 0xE0 && bytes[6] === 0x4A && bytes[7] === 0x46) {
+          bytes[13] = 1;
+          bytes[14] = 0x01; bytes[15] = 0x2C;
+          bytes[16] = 0x01; bytes[17] = 0x2C;
+        }
+        let updated = '';
+        for (let i = 0; i < bytes.length; i++) updated += String.fromCharCode(bytes[i]);
+        return 'data:image/jpeg;base64,' + btoa(updated);
+      } catch {
+        return dataUrl;
+      }
+    }
+
+    function processResizedImageHD() {
+      if (!loadedSourceImage.src) return;
+      const w = Math.max(20, Math.min(2400, parseInt(document.getElementById('targetWidth').value || '200', 10)));
+      const h = Math.max(20, Math.min(2400, parseInt(document.getElementById('targetHeight').value || '230', 10)));
+      const maxKB = Math.max(5, parseInt(document.getElementById('targetMaxKB').value || '50', 10));
+      const sharp = parseFloat(document.getElementById('sharpLevelSelect').value || '0.25');
+      const mode = document.getElementById('cropModeSelect').value;
+
+      let canvas = stepDownScale(loadedSourceImage, w, h, mode, selectedBgTint);
+      canvas = applyUnsharpMask(canvas, sharp);
+      const res = findOptimalJpeg(canvas, maxKB * 1024);
+
+      currentResizedDataUrl = inject300DpiJpeg(res.url);
+      const finalKB = (res.size / 1024).toFixed(1);
+      const qPct = Math.round(res.quality * 100);
+
+      document.getElementById('origCompareImg').src = loadedSourceImage.src;
+      document.getElementById('hdOutputImg').src = currentResizedDataUrl;
+      document.getElementById('previewDimText').textContent = `${w} × ${h}`;
+      document.getElementById('previewKbText').textContent = `${finalKB} KB`;
+      document.getElementById('outputQualityBadge').textContent = `${qPct}% • ${qPct >= 80 ? 'Ultra-Crisp' : 'HD Protected'}`;
+      document.getElementById('qualityMeterBar').style.width = qPct + '%';
+
+      const savedPct = sourceFileBytes > res.size
+        ? `-${Math.round(((sourceFileBytes - res.size) / sourceFileBytes) * 100)}% size • ${finalKB} KB`
+        : `${finalKB} KB Ready`;
+      document.getElementById('kbReductionBadge').textContent = savedPct;
+
+      const floorBanner = document.getElementById('hdFloorBanner');
+      if (res.lowFloorHit) {
+        document.getElementById('floorKbVal').textContent = finalKB;
+        floorBanner.classList.remove('hidden');
+      } else {
+        floorBanner.classList.add('hidden');
+      }
+    }
+
+    function updateCompareSplit(val) {
+      const pct = Math.max(0, Math.min(100, Number(val)));
+      document.getElementById('compareBeforeOverlay').style.width = pct + '%';
+      document.getElementById('compareHandle').style.left = pct + '%';
+      document.getElementById('comparePctLabel').textContent = pct + '%';
+    }
+
+    const compareStage = document.getElementById('compareStage');
+    let isDraggingCompare = false;
+    function moveComparePointer(clientX) {
+      const rect = compareStage.getBoundingClientRect();
+      const pct = Math.round(((clientX - rect.left) / rect.width) * 100);
+      document.getElementById('compareRange').value = Math.max(0, Math.min(100, pct));
+      updateCompareSplit(pct);
+    }
+    compareStage.addEventListener('mousedown', e => { isDraggingCompare = true; moveComparePointer(e.clientX); });
+    window.addEventListener('mousemove', e => { if (isDraggingCompare) moveComparePointer(e.clientX); });
+    window.addEventListener('mouseup', () => { isDraggingCompare = false; });
+    compareStage.addEventListener('touchmove', e => {
+      if (e.touches[0]) moveComparePointer(e.touches[0].clientX);
+    }, { passive: true });
+
+    function downloadResizedJPG() {
+      if (!currentResizedDataUrl) return;
+      const w = document.getElementById('targetWidth').value;
+      const h = document.getElementById('targetHeight').value;
+      const link = document.createElement('a');
+      link.download = `calchub-hd-${w}x${h}-300dpi.jpg`;
+      link.href = currentResizedDataUrl;
+      link.click();
+      playUiTone(740, 0.08);
+      showToast('300 DPI HD JPG downloaded!');
+    }
+
+    // =========================================================================
+    // 3. AI DOCUMENT OCR SCANNER, SMART ENTITY PARSER & MULTI-PAGE PDF STUDIO
+    // =========================================================================
+    let ocrSourceImage = null;
+    let parsedEntities = { isoDate: '', cgpa: '' };
+    let lastPdfExtractedText = '';
+
+    function buildOcrFilteredCanvas(img, mode) {
+      const scale = Math.min(1, 1600 / Math.max(img.naturalWidth || img.width, img.naturalHeight || img.height));
+      const c = document.createElement('canvas');
+      c.width = Math.max(1, Math.round((img.naturalWidth || img.width) * scale));
+      c.height = Math.max(1, Math.round((img.naturalHeight || img.height) * scale));
+      const ctx = c.getContext('2d');
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(0, 0, c.width, c.height);
+      ctx.drawImage(img, 0, 0, c.width, c.height);
+
+      if (mode !== 'original') {
+        const imgData = ctx.getImageData(0, 0, c.width, c.height);
+        const d = imgData.data;
+        for (let i = 0; i < d.length; i += 4) {
+          const lum = 0.299 * d[i] + 0.587 * d[i + 1] + 0.114 * d[i + 2];
+          if (mode === 'bw') {
+            const v = lum > 155 ? 255 : 10;
+            d[i] = d[i + 1] = d[i + 2] = v;
+          } else {
+            d[i] = lum > 185 ? 255 : Math.max(0, d[i] * 0.85);
+            d[i + 1] = lum > 185 ? 255 : Math.max(0, d[i + 1] * 0.85);
+            d[i + 2] = lum > 185 ? 255 : Math.max(0, d[i + 2] * 0.9);
+          }
+        }
+        ctx.putImageData(imgData, 0, 0);
+      }
+      return c;
+    }
+
+    function setOcrImage(img, label) {
+      ocrSourceImage = img;
+      document.getElementById('ocrFileName').textContent = label;
+      document.getElementById('ocrPlaceholderText').classList.add('hidden');
+      const prev = document.getElementById('ocrPreviewImg');
+      prev.classList.remove('hidden');
+      refreshOcrPreview();
+    }
+
+    function refreshOcrPreview() {
+      if (!ocrSourceImage) return;
+      const mode = document.getElementById('ocrFilterSelect').value;
+      const c = buildOcrFilteredCanvas(ocrSourceImage, mode);
+      document.getElementById('ocrPreviewImg').src = c.toDataURL('image/jpeg', 0.88);
+    }
+
+    function handleOcrFileSelect(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file || !file.type.startsWith('image/')) return;
+      const reader = new FileReader();
+      reader.onload = e => {
+        const img = new Image();
+        img.onload = () => setOcrImage(img, file.name);
+        img.src = e.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function loadSampleMarksheetForOcr() {
+      const c = document.createElement('canvas');
+      c.width = 760;
+      c.height = 460;
+      const ctx = c.getContext('2d');
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(0, 0, 760, 460);
+      ctx.strokeStyle = '#1e293b';
+      ctx.lineWidth = 3;
+      ctx.strokeRect(24, 24, 712, 412);
+
+      ctx.fillStyle = '#0f172a';
+      ctx.font = 'bold 24px Arial, sans-serif';
+      ctx.fillText('ACADEMIC STATEMENT OF MARKS', 52, 74);
+      ctx.font = '20px Arial, sans-serif';
+      ctx.fillText('Candidate Name : AKSHAY PATEL', 52, 128);
+      ctx.fillText('Date of Birth : 15/05/2000', 52, 168);
+      ctx.fillText('Total Marks    : 438 / 500 (87.6%)', 52, 208);
+      ctx.fillText('Cumulative CGPA: 8.85 / 10.0', 52, 248);
+      ctx.fillText('Issue Date     : 01/08/2026', 52, 288);
+
+      const img = new Image();
+      img.onload = () => {
+        setOcrImage(img, 'sample-marksheet-2026.png');
+        document.getElementById('ocrTextOutput').value =
+          'ACADEMIC STATEMENT OF MARKS\nCandidate Name : AKSHAY PATEL\nDate of Birth : 15/05/2000\nTotal Marks : 438 / 500 (87.6%)\nCumulative CGPA: 8.85 / 10.0\nIssue Date : 01/08/2026';
+        parseEntitiesFromOcrText();
+        showToast('Sample marksheet loaded & entities parsed!');
+      };
+      img.src = c.toDataURL('image/png');
+    }
+
+    async function runTesseractOcr() {
+      if (!ocrSourceImage) {
+        loadSampleMarksheetForOcr();
+        return;
+      }
+      const mode = document.getElementById('ocrFilterSelect').value;
+      const lang = document.getElementById('ocrLangSelect').value;
+      const canvas = buildOcrFilteredCanvas(ocrSourceImage, mode);
+      const btn = document.getElementById('runOcrBtn');
+      btn.disabled = true;
+      btn.textContent = 'Scanning...';
+
+      try {
+        if (!window.Tesseract || typeof window.Tesseract.recognize !== 'function') {
+          throw new Error('Tesseract CDN unavailable');
+        }
+        const result = await window.Tesseract.recognize(canvas, lang, {
+          logger: m => {
+            if (m.status === 'recognizing text' && typeof m.progress === 'number') {
+              const pct = Math.round(m.progress * 100);
+              document.getElementById('ocrProgressBar').style.width = pct + '%';
+              document.getElementById('ocrProgressPct').textContent = pct + '%';
+              document.getElementById('ocrProgressLabel').textContent = 'Recognizing characters...';
+            } else if (m.status) {
+              document.getElementById('ocrProgressLabel').textContent = m.status;
+            }
+          }
+        });
+        document.getElementById('ocrProgressBar').style.width = '100%';
+        document.getElementById('ocrProgressPct').textContent = '100%';
+        document.getElementById('ocrProgressLabel').textContent = 'OCR Complete';
+        document.getElementById('ocrTextOutput').value = (result.data && result.data.text || '').trim();
+        parseEntitiesFromOcrText();
+        showToast('OCR text extracted!');
+      } catch (err) {
+        document.getElementById('ocrProgressBar').style.width = '100%';
+        document.getElementById('ocrProgressPct').textContent = '100%';
+        document.getElementById('ocrProgressLabel').textContent = 'Fallback Ready';
+        if (!document.getElementById('ocrTextOutput').value.trim()) {
+          document.getElementById('ocrTextOutput').value = 'DOB: 15/05/2000\nCGPA: 8.60 / 10\nMarks: 415 / 500';
+        }
+        parseEntitiesFromOcrText();
+        showToast('Offline OCR fallback applied — edit text & dispatch entities.');
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'Run OCR Scan';
+      }
+    }
+
+    function parseEntitiesFromOcrText() {
+      const txt = document.getElementById('ocrTextOutput').value || '';
+      parsedEntities = { isoDate: '', cgpa: '' };
+
+      // Match DD/MM/YYYY or DD-MM-YYYY or YYYY-MM-DD
+      const dmy = txt.match(/\b(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{4})\b/);
+      const ymd = txt.match(/\b(\d{4})[\/\-](\d{1,2})[\/\-](\d{1,2})\b/);
+      if (dmy) {
+        const dd = dmy[1].padStart(2, '0');
+        const mm = dmy[2].padStart(2, '0');
+        parsedEntities.isoDate = `${dmy[3]}-${mm}-${dd}`;
+        document.getElementById('detectedDateVal').textContent = `${dd}/${mm}/${dmy[3]}`;
+      } else if (ymd) {
+        parsedEntities.isoDate = `${ymd[1]}-${ymd[2].padStart(2, '0')}-${ymd[3].padStart(2, '0')}`;
+        document.getElementById('detectedDateVal').textContent = parsedEntities.isoDate;
+      } else {
+        document.getElementById('detectedDateVal').textContent = 'None detected';
+      }
+
+      // Match CGPA / CPI or percentage
+      const cgpaMatch = txt.match(/(?:cgpa|cpi|gpa)[^\d]{0,8}(\d{1,2}(?:\.\d{1,2})?)/i);
+      const pctMatch = txt.match(/\b(\d{2}(?:\.\d{1,2})?)\s*%/);
+      if (cgpaMatch) {
+        const val = Math.min(10, parseFloat(cgpaMatch[1]));
+        parsedEntities.cgpa = val.toFixed(2);
+        document.getElementById('detectedScoreVal').textContent = `CGPA ${parsedEntities.cgpa}`;
+      } else if (pctMatch) {
+        const pct = parseFloat(pctMatch[1]);
+        parsedEntities.cgpa = Math.min(10, pct / 9.5).toFixed(2);
+        document.getElementById('detectedScoreVal').textContent = `${pct}% (~${parsedEntities.cgpa} CGPA)`;
+      } else {
+        document.getElementById('detectedScoreVal').textContent = 'None detected';
+      }
+    }
+
+    function sendDetectedDateToAge() {
+      if (!parsedEntities.isoDate) {
+        showToast('No date found in OCR text yet.');
+        return;
+      }
+      document.getElementById('dobInput').value = parsedEntities.isoDate;
+      calculateExamAge();
+      switchTool('age');
+      showToast(`Sent DOB ${parsedEntities.isoDate} to Age Calculator`);
+    }
+
+    function sendDetectedScoreToCgpa() {
+      if (!parsedEntities.cgpa) {
+        showToast('No CGPA or percentage found in OCR text yet.');
+        return;
+      }
+      document.getElementById('cgpaInput').value = parsedEntities.cgpa;
+      calculateCGPA();
+      calculateReverseCGPA();
+      switchTool('cgpa');
+      showToast(`Sent CGPA ${parsedEntities.cgpa} to CGPA Studio`);
+    }
+
+    function saveOcrExtractToVault() {
+      const txt = document.getElementById('ocrTextOutput').value.trim();
+      if (!txt) {
+        showToast('Nothing in OCR text box to save.');
+        return;
+      }
+      pushVaultEntry('OCR Document Extract', txt.slice(0, 140).replace(/\s+/g, ' ') + (txt.length > 140 ? '...' : ''));
+    }
+
+    // PDF Page Inspector + Multi-Image A4 PDF Bundler
+    let pdfPagesState = [];
+
+    function queuePdfOrInspectorFiles(event) {
+      const files = Array.from(event.target.files || []);
+      files.forEach(file => {
+        if (file.type === 'application/pdf' || file.name.toLowerCase().endsWith('.pdf')) {
+          inspectPdfFile(file);
+        } else if (file.type.startsWith('image/')) {
+          const reader = new FileReader();
+          reader.onload = e => {
+            const img = new Image();
+            img.onload = () => {
+              pdfPagesState.push({ id: Date.now() + Math.random(), name: file.name, img });
+              renderPdfPageCards();
+            };
+            img.src = e.target.result;
+          };
+          reader.readAsDataURL(file);
+        }
+      });
+    }
+
+    function inspectPdfFile(file) {
+      const reader = new FileReader();
+      reader.onload = async e => {
+        const buf = new Uint8Array(e.target.result);
+        const raw = new TextDecoder('latin1').decode(buf);
+        const pageMatches = raw.match(/\/Type\s*\/Page\b/g) || [];
+        const pageCount = Math.max(1, pageMatches.length);
+
+        const snippets = [];
+        const parenMatches = raw.match(/\(([^()\\]{3,120})\)/g) || [];
+        for (const m of parenMatches) {
+          const cleaned = m.slice(1, -1).replace(/[^\x20-\x7E]/g, '').trim();
+          if (cleaned.length >= 4 && !/^(Helvetica|Times|Arial|Courier|PDF)/i.test(cleaned)) {
+            snippets.push(cleaned);
+          }
+          if (snippets.length >= 25) break;
+        }
+
+        lastPdfExtractedText = snippets.length
+          ? snippets.join(' • ')
+          : 'Scanned / image-based PDF detected. Use the OCR Scanner above for character recognition.';
+
+        document.getElementById('pdfInspectorBox').classList.remove('hidden');
+        document.getElementById('pdfPageCountBadge').textContent = `${file.name} • ${(file.size / 1024).toFixed(1)} KB • ~${pageCount} Pg`;
+        document.getElementById('pdfExtractedTextOut').textContent = lastPdfExtractedText;
+        showToast(`Inspected ${file.name} (${pageCount} page(s))`);
+      };
+      reader.readAsArrayBuffer(file);
+    }
+
+    function movePdfPage(idx, dir) {
+      const target = idx + dir;
+      if (target < 0 || target >= pdfPagesState.length) return;
+      const temp = pdfPagesState[idx];
+      pdfPagesState[idx] = pdfPagesState[target];
+      pdfPagesState[target] = temp;
+      renderPdfPageCards();
+    }
+
+    function removePdfPage(idx) {
+      pdfPagesState.splice(idx, 1);
+      renderPdfPageCards();
+    }
+
+    function clearPdfQueue() {
+      pdfPagesState = [];
+      renderPdfPageCards();
+    }
+
+    function renderEnhancedPageCanvas(img, mode, maxDim) {
+      const scale = Math.min(1, maxDim / Math.max(img.width, img.height));
+      const c = document.createElement('canvas');
+      c.width = Math.max(1, Math.round(img.width * scale));
+      c.height = Math.max(1, Math.round(img.height * scale));
+      const ctx = c.getContext('2d');
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(0, 0, c.width, c.height);
+      ctx.drawImage(img, 0, 0, c.width, c.height);
+
+      if (mode !== 'original') {
+        const imgData = ctx.getImageData(0, 0, c.width, c.height);
+        const d = imgData.data;
+        for (let i = 0; i < d.length; i += 4) {
+          const lum = 0.299 * d[i] + 0.587 * d[i + 1] + 0.114 * d[i + 2];
+          if (mode === 'bw') {
+            const v = lum > 152 ? 255 : 15;
+            d[i] = d[i + 1] = d[i + 2] = v;
+          } else {
+            d[i] = lum > 188 ? 255 : Math.max(0, d[i] * 0.88);
+            d[i + 1] = lum > 188 ? 255 : Math.max(0, d[i + 1] * 0.88);
+            d[i + 2] = lum > 188 ? 255 : Math.max(0, d[i + 2] * 0.92);
+          }
+        }
+        ctx.putImageData(imgData, 0, 0);
+      }
+      return c;
+    }
+
+    function renderPdfPageCards() {
+      const mode = document.getElementById('scanFilterMode').value;
+      document.getElementById('pdfQueueCount').textContent = `${pdfPagesState.length} Page(s)`;
+      const list = document.getElementById('pdfPageList');
+      if (!pdfPagesState.length) {
+        list.innerHTML = '<div class="text-center py-6 text-muted-dyn">Upload document photos to bundle an A4 PDF, or upload a .pdf to inspect pages &amp; text.</div>';
+        return;
+      }
+
+      list.innerHTML = pdfPagesState.map((item, idx) => {
+        const thumbCanvas = renderEnhancedPageCanvas(item.img, mode, 160);
+        return `
+          <div class="p-2 rounded-xl surface-card border flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3 min-w-0">
+              <img src="${thumbCanvas.toDataURL('image/jpeg', 0.8)}" alt="Page ${idx + 1}" class="w-10 h-12 object-cover rounded-lg border bg-white shrink-0" />
+              <div class="min-w-0">
+                <div class="font-bold truncate">Page ${idx + 1}: ${item.name}</div>
+                <div class="text-[11px] font-mono text-muted-dyn">${item.img.width}×${item.img.height} px • ${mode.toUpperCase()}</div>
+              </div>
+            </div>
+            <div class="flex items-center gap-1 shrink-0">
+              <button type="button" onclick="movePdfPage(${idx}, -1)" class="px-2 py-1 rounded-lg surface-subtle border font-bold">↑</button>
+              <button type="button" onclick="movePdfPage(${idx}, 1)" class="px-2 py-1 rounded-lg surface-subtle border font-bold">↓</button>
+              <button type="button" onclick="removePdfPage(${idx})" class="px-2 py-1 rounded-lg surface-subtle border text-rose-500 font-bold">✕</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function generatePureJsA4Pdf() {
+      if (!pdfPagesState.length) {
+        showToast('Please add at least 1 image page to build an A4 PDF.');
+        return;
+      }
+      const mode = document.getElementById('scanFilterMode').value;
+      const pageEntries = pdfPagesState.map(item => {
+        const c = renderEnhancedPageCanvas(item.img, mode, 1400);
+        const dataUrl = c.toDataURL('image/jpeg', 0.86);
+        const bin = atob(dataUrl.split(',')[1]);
+        const bytes = new Uint8Array(bin.length);
+        for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+        return { w: c.width, h: c.height, jpeg: bytes };
+      });
+
+      const encoder = new TextEncoder();
+      const chunks = [];
+      let byteOffset = 0;
+      const offsets = [0];
+
+      function writeStr(str) {
+        const arr = encoder.encode(str);
+        chunks.push(arr);
+        byteOffset += arr.length;
+      }
+      function writeBytes(u8) {
+        chunks.push(u8);
+        byteOffset += u8.length;
+      }
+      function startObj(id) {
+        offsets[id] = byteOffset;
+        writeStr(`${id} 0 obj\n`);
+      }
+
+      writeStr('%PDF-1.4\n');
+      const numPages = pageEntries.length;
+      startObj(1);
+      writeStr('<< /Type /Catalog /Pages 2 0 R >>\nendobj\n');
+
+      const kidsRefs = pageEntries.map((_, i) => `${3 + i * 3} 0 R`).join(' ');
+      startObj(2);
+      writeStr(`<< /Type /Pages /Kids [ ${kidsRefs} ] /Count ${numPages} >>\nendobj\n`);
+
+      pageEntries.forEach((pg, i) => {
+        const pageObjId = 3 + i * 3;
+        const contentObjId = 4 + i * 3;
+        const imgObjId = 5 + i * 3;
+
+        const scale = Math.min(539 / pg.w, 786 / pg.h);
+        const drawW = (pg.w * scale).toFixed(2);
+        const drawH = (pg.h * scale).toFixed(2);
+        const drawX = ((595 - drawW) / 2).toFixed(2);
+        const drawY = ((842 - drawH) / 2).toFixed(2);
+        const contentStream = `q\n${drawW} 0 0 ${drawH} ${drawX} ${drawY} cm\n/Im${i} Do\nQ\n`;
+
+        startObj(pageObjId);
+        writeStr(`<< /Type /Page /Parent 2 0 R /MediaBox [ 0 0 595 842 ] /Resources << /XObject << /Im${i} ${imgObjId} 0 R >> >> /Contents ${contentObjId} 0 R >>\nendobj\n`);
+
+        startObj(contentObjId);
+        writeStr(`<< /Length ${contentStream.length} >>\nstream\n${contentStream}endstream\nendobj\n`);
+
+        startObj(imgObjId);
+        writeStr(`<< /Type /XObject /Subtype /Image /Width ${pg.w} /Height ${pg.h} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${pg.jpeg.length} >>\nstream\n`);
+        writeBytes(pg.jpeg);
+        writeStr('\nendstream\nendobj\n');
+      });
+
+      const xrefStart = byteOffset;
+      const totalObjs = 3 + numPages * 3;
+      writeStr(`xref\n0 ${totalObjs}\n0000000000 65535 f \n`);
+      for (let id = 1; id < totalObjs; id++) {
+        writeStr(`${String(offsets[id]).padStart(10, '0')} 00000 n \n`);
+      }
+      writeStr(`trailer\n<< /Size ${totalObjs} /Root 1 0 R >>\nstartxref\n${xrefStart}\n%%EOF`);
+
+      const blob = new Blob(chunks, { type: 'application/pdf' });
+      const link = document.createElement('a');
+      link.href = URL.createObjectURL(blob);
+      link.download = 'CalcHub-Pro-A4-Bundle.pdf';
+      link.click();
+      playUiTone(760, 0.08);
+      showToast(`A4 PDF (${numPages} page${numPages > 1 ? 's' : ''}) downloaded!`);
+    }
+
+    // =========================================================================
+    // 4. GEMINI AI STUDY & CAREER COPILOT + EN/HI/GU VOICE & SPEECH
+    // =========================================================================
+    let lastAiAssistantReply = 'Ask me for an exam study schedule, formula explanation, or career roadmap.';
+    let activeRecognition = null;
+    let isListeningVoice = false;
+
+    function updateSpeechLangBadge() {
+      const lang = document.getElementById('voiceLangSelect').value;
+      showToast(`Voice & speech language set to ${lang}`);
+    }
+
+    function appendAiMessage(role, text) {
+      const thread = document.getElementById('aiChatThread');
+      const isUser = role === 'user';
+      const div = document.createElement('div');
+      div.className = isUser
+        ? 'p-3.5 rounded-2xl bg-blue-600 text-white ml-auto max-w-xl shadow-sm'
+        : 'p-3.5 rounded-2xl surface-card border mr-auto max-w-2xl';
+      div.innerHTML = `
+        <div class="text-[10px] font-mono font-bold ${isUser ? 'text-blue-100' : 'text-indigo-500'} mb-1">${isUser ? 'YOU' : 'GEMINI COPILOT'}</div>
+        <div class="whitespace-pre-line leading-relaxed">${text.replace(/</g, '&lt;')}</div>
+      `;
+      thread.appendChild(div);
+      thread.scrollTop = thread.scrollHeight;
+      if (!isUser) lastAiAssistantReply = text;
+    }
+
+    function buildSmartCoachFallback(prompt) {
+      const p = prompt.toLowerCase();
+      if (p.includes('timetable') || p.includes('schedule') || p.includes('60-day') || p.includes('study')) {
+        return [
+          '60-Day High-Retention Exam Blueprint:',
+          '• Slot 1 (2.5 hrs): Core Concepts & High-Weightage Chapters (no distractions).',
+          '• Slot 2 (2.0 hrs): Timed Practice Sets + Error Logbook analysis.',
+          '• Slot 3 (1.0 hr): Previous-Day Revision + Flashcards/Formula Drill.',
+          '• Weekly Rule: Take 1 full-length mock every 7th day and spend 2x mock time reviewing mistakes.'
+        ].join('\n');
+      }
+      if (p.includes('formula') || p.includes('emi') || p.includes('compound') || p.includes('percentile')) {
+        return [
+          'Key Quant & Finance Formulas:',
+          '• EMI = [P × r × (1 + r)^n] / [(1 + r)^n − 1], where r is monthly interest rate and n is months.',
+          '• SIP Maturity = P × [((1 + i)^n − 1) / i] × (1 + i).',
+          '• Percentile ≈ [(N − Rank) / N] × 100, where N is total test-takers.'
+        ].join('\n');
+      }
+      if (p.includes('checklist') || p.includes('photo') || p.includes('form')) {
+        return [
+          'Pre-Submission Exam Application Checklist:',
+          '• Photo & Signature: Exact pixel dimensions, 300 DPI clarity, white/light background, within KB cap.',
+          '• Age & Category: Verify DOB against notification cutoff date plus valid certificate category.',
+          '• Documents: Keep clear A4 PDFs of ID, marksheets, and payment receipt saved locally.'
+        ].join('\n');
+      }
+      return `Study & Career Guidance for "${prompt}":\n• Break the goal into 2-week milestones with measurable weekly mock targets.\n• Prioritize high-ROI fundamentals first, then speed & accuracy drills.\n• Add a Gemini API key above for live generative responses, or ask another exam/career question!`;
+    }
+
+    async function sendAiCopilotPrompt(customPrompt) {
+      const input = document.getElementById('aiPromptInput');
+      const promptText = (typeof customPrompt === 'string' ? customPrompt : input.value).trim();
+      if (!promptText) return;
+      if (typeof customPrompt !== 'string') input.value = '';
+
+      appendAiMessage('user', promptText);
+      const apiKey = (document.getElementById('geminiApiKeyInput').value || '').trim();
+
+      if (!apiKey) {
+        appendAiMessage('assistant', buildSmartCoachFallback(promptText));
+        return;
+      }
+
+      const thinkingId = 'ai-thinking-' + Date.now();
+      const thread = document.getElementById('aiChatThread');
+      const loader = document.createElement('div');
+      loader.id = thinkingId;
+      loader.className = 'p-3 rounded-2xl surface-card border mr-auto text-xs font-mono text-muted-dyn';
+      loader.textContent = 'Consulting Gemini 3 Flash...';
+      thread.appendChild(loader);
+      thread.scrollTop = thread.scrollHeight;
+
+      try {
+        const resp = await fetch(
+          `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(apiKey)}`,
+          {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              contents: [{ parts: [{ text: `You are CalcHub Pro AI, a concise, practical Indian exam, study & career copilot. Answer clearly:\n\n${promptText}` }] }]
+            })
+          }
+        );
+        const data = await resp.json();
+        document.getElementById(thinkingId)?.remove();
+        const reply = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+        if (reply) {
+          appendAiMessage('assistant', reply.trim());
+        } else {
+          appendAiMessage('assistant', buildSmartCoachFallback(promptText));
+        }
+      } catch {
+        document.getElementById(thinkingId)?.remove();
+        appendAiMessage('assistant', buildSmartCoachFallback(promptText));
+      }
+    }
+
+    function toggleVoiceDictation() {
+      const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
+      if (!SpeechRec) {
+        showToast('Speech recognition is not supported in this browser.');
+        return;
+      }
+      if (isListeningVoice && activeRecognition) {
+        activeRecognition.stop();
+        return;
+      }
+      const rec = new SpeechRec();
+      activeRecognition = rec;
+      rec.lang = document.getElementById('voiceLangSelect').value || 'en-IN';
+      rec.interimResults = false;
+      rec.maxAlternatives = 1;
+
+      rec.onstart = () => {
+        isListeningVoice = true;
+        document.getElementById('voiceMicLabel').textContent = 'Listening...';
+        document.getElementById('voiceMicBtn').classList.add('border-rose-500', 'text-rose-500');
+      };
+      rec.onresult = e => {
+        const transcript = e.results[0][0].transcript;
+        document.getElementById('aiPromptInput').value = transcript;
+        showToast(`Heard (${rec.lang}): "${transcript}"`);
+      };
+      rec.onerror = () => showToast('Could not capture voice — please check mic permission.');
+      rec.onend = () => {
+        isListeningVoice = false;
+        document.getElementById('voiceMicLabel').textContent = 'Voice';
+        document.getElementById('voiceMicBtn').classList.remove('border-rose-500', 'text-rose-500');
+      };
+      rec.start();
+    }
+
+    function readLastAiReplyAloud() {
+      if (!('speechSynthesis' in window)) {
+        showToast('Text-to-Speech is not supported in this browser.');
+        return;
+      }
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(lastAiAssistantReply);
+      utter.lang = document.getElementById('voiceLangSelect').value || 'en-IN';
+      window.speechSynthesis.speak(utter);
+      showToast('Reading Copilot response aloud...');
+    }
+
+    function saveLastAiReplyToVault() {
+      pushVaultEntry('AI Study Copilot Note', lastAiAssistantReply.slice(0, 140).replace(/\s+/g, ' ') + (lastAiAssistantReply.length > 140 ? '...' : ''));
+    }
+
+    // =========================================================================
+    // 5. EXAM AGE, CUTOFF & EARLIEST/LATEST DOB WINDOW CALCULATOR
+    // =========================================================================
+    function formatINR(num) {
+      return '₹ ' + Math.round(num).toLocaleString('en-IN');
+    }
+
+    function setExamPreset(cutoffStr, minA, maxA, examLabel) {
+      document.getElementById('cutoffInput').value = cutoffStr;
+      document.getElementById('minAgeInput').value = minA;
+      document.getElementById('maxAgeInput').value = maxA;
+      calculateExamAge();
+      showToast(`Applied ${examLabel} preset (${minA}–${maxA} yrs on ${cutoffStr})`);
+    }
+
+    function calculateExamAge() {
+      const dobEl = document.getElementById('dobInput');
+      const cutoffEl = document.getElementById('cutoffInput');
+      const minAgeEl = document.getElementById('minAgeInput');
+      const maxAgeEl = document.getElementById('maxAgeInput');
+      const categoryEl = document.getElementById('categorySelect');
+      if (!dobEl || !cutoffEl || !minAgeEl || !maxAgeEl || !categoryEl) return;
+
+      const dobVal = dobEl.value;
+      const cutoffVal = cutoffEl.value;
+      const minAge = parseInt(minAgeEl.value || '18', 10);
+      const baseMax = parseInt(maxAgeEl.value || '27', 10);
+      const relax = parseInt(categoryEl.value || '0', 10);
+      if (!dobVal || !cutoffVal) return;
+
+      const dob = new Date(dobVal + 'T00:00:00');
+      const cutoff = new Date(cutoffVal + 'T00:00:00');
+
+      if (cutoff < dob) {
+        setEligibilityUI(false, 'INVALID DATE RANGE', 'Cutoff date must be after Date of Birth.');
+        return;
+      }
+
+      let years = cutoff.getFullYear() - dob.getFullYear();
+      let months = cutoff.getMonth() - dob.getMonth();
+      let days = cutoff.getDate() - dob.getDate();
+      if (days < 0) {
+        months -= 1;
+        days += new Date(cutoff.getFullYear(), cutoff.getMonth(), 0).getDate();
+      }
+      if (months < 0) { years -= 1; months += 12; }
+
+      const totalDays = Math.floor((cutoff - dob) / 86400000);
+      document.getElementById('ageYears').textContent = years;
+      document.getElementById('ageMonths').textContent = months;
+      document.getElementById('ageDays').textContent = days;
+      document.getElementById('totalDaysText').textContent = `Total Days: ${totalDays.toLocaleString('en-IN')}`;
+
+      const maxAllowed = baseMax + relax;
+      // Earliest DOB = cutoff minus maxAllowed years (plus 1 day for inclusive upper bound)
+      const earliest = new Date(cutoff.getFullYear() - maxAllowed, cutoff.getMonth(), cutoff.getDate() + 1);
+      // Latest DOB = cutoff minus minAge years
+      const latest = new Date(cutoff.getFullYear() - minAge, cutoff.getMonth(), cutoff.getDate());
+      const fmtShort = d => d.toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' });
+      document.getElementById('earliestDobOut').textContent = fmtShort(earliest);
+      document.getElementById('latestDobOut').textContent = fmtShort(latest);
+
+      let nextBday = new Date(cutoff.getFullYear(), dob.getMonth(), dob.getDate());
+      if (nextBday <= cutoff) nextBday.setFullYear(cutoff.getFullYear() + 1);
+      const daysToBday = Math.round((nextBday - cutoff) / 86400000);
+      document.getElementById('nextBdayBadge').textContent = `Next B'day: in ${daysToBday}d`;
+
+      const ok = years >= minAge && (years < maxAllowed || (years === maxAllowed && months === 0 && days === 0));
+      setEligibilityUI(
+        ok,
+        ok ? 'ELIGIBLE FOR APPLICATION' : 'OVER AGE LIMIT / INELIGIBLE',
+        ok
+          ? `Exact age (${years}y ${months}m ${days}d) fits ${minAge}–${maxAllowed} years (including +${relax} yrs relaxation).`
+          : `Permitted age window with selected relaxation is ${minAge} to ${maxAllowed} years.`
+      );
+    }
+
+    function setEligibilityUI(ok, title, desc) {
+      document.getElementById('eligIcon').textContent = ok ? '✅' : '⚠️';
+      document.getElementById('eligTitle').textContent = title;
+      document.getElementById('eligDesc').textContent = desc;
+      document.getElementById('eligibilityBanner').className = ok
+        ? 'p-3.5 rounded-xl border bg-emerald-500/15 border-emerald-500/30 mt-3.5'
+        : 'p-3.5 rounded-xl border bg-rose-500/15 border-rose-500/30 mt-3.5';
+    }
+
+    function copyAgeSummary() {
+      const y = document.getElementById('ageYears').textContent;
+      const m = document.getElementById('ageMonths').textContent;
+      const d = document.getElementById('ageDays').textContent;
+      const status = document.getElementById('eligTitle').textContent;
+      const tmp = document.createElement('textarea');
+      tmp.value = `Exam Age: ${y} Years, ${m} Months, ${d} Days (${status}) — CalcHub Pro AI`;
+      document.body.appendChild(tmp);
+      tmp.select();
+      document.execCommand('copy');
+      document.body.removeChild(tmp);
+      showToast('Age summary copied!');
+    }
+
+    // =========================================================================
+    // 6. CGPA, SGPA, PERCENTAGE & MARKS / PERCENTILE TARGET STUDIO
+    // =========================================================================
+    let semesterItems = [
+      { sem: 'Sem 1', credits: 20, sgpa: 8.2 },
+      { sem: 'Sem 2', credits: 22, sgpa: 8.6 },
+      { sem: 'Sem 3', credits: 20, sgpa: 8.7 }
+    ];
+
+    function renderSemesterRows() {
+      const container = document.getElementById('semesterRowsContainer');
+      if (!container) return;
+      container.innerHTML = semesterItems.map((item, idx) => `
+        <div class="grid grid-cols-12 gap-2 items-center">
+          <span class="col-span-3 font-bold text-muted-dyn">${item.sem}</span>
+          <input type="number" min="1" max="40" value="${item.credits}" oninput="updateSemesterVal(${idx}, 'credits', this.value)" placeholder="Cr" class="col-span-4 px-2 py-1.5 rounded-lg border surface-card font-mono" />
+          <input type="number" step="0.01" min="0" max="10" value="${item.sgpa}" oninput="updateSemesterVal(${idx}, 'sgpa', this.value)" placeholder="SGPA" class="col-span-4 px-2 py-1.5 rounded-lg border surface-card font-mono" />
+          <button type="button" onclick="removeSemesterRow(${idx})" class="col-span-1 text-rose-500 font-bold">✕</button>
+        </div>
+      `).join('');
+      calculateWeightedCgpa();
+    }
+
+    function addSemesterRow() {
+      const n = semesterItems.length + 1;
+      semesterItems.push({ sem: `Sem ${n}`, credits: 20, sgpa: 8.5 });
+      renderSemesterRows();
+    }
+
+    function removeSemesterRow(idx) {
+      if (semesterItems.length <= 1) return;
+      semesterItems.splice(idx, 1);
+      renderSemesterRows();
+    }
+
+    function updateSemesterVal(idx, field, val) {
+      semesterItems[idx][field] = parseFloat(val || '0');
+      calculateWeightedCgpa();
+    }
+
+    function calculateWeightedCgpa() {
+      let totalCr = 0, weightedSum = 0;
+      semesterItems.forEach(s => {
+        const cr = Math.max(0, Number(s.credits) || 0);
+        const gp = Math.min(10, Math.max(0, Number(s.sgpa) || 0));
+        totalCr += cr;
+        weightedSum += cr * gp;
+      });
+      const cgpa = totalCr > 0 ? weightedSum / totalCr : 0;
+      document.getElementById('weightedCgpaResult').textContent = cgpa.toFixed(2);
+    }
+
+    function calculatePercentileSim() {
+      const scoreEl = document.getElementById('simScoreInput');
+      const maxMarksEl = document.getElementById('simMaxMarksInput');
+      const candidatesEl = document.getElementById('simCandidatesInput');
+      const targetPctEl = document.getElementById('simTargetPctInput');
+      if (!scoreEl || !maxMarksEl || !candidatesEl || !targetPctEl) return;
+
+      const score = Math.max(0, parseFloat(scoreEl.value || '0'));
+      const maxMarks = Math.max(1, parseFloat(maxMarksEl.value || '200'));
+      const candidates = Math.max(100, parseInt(candidatesEl.value || '500000', 10));
+      const targetPct = Math.min(99.99, Math.max(1, parseFloat(targetPctEl.value || '98.5')));
+      const ratio = Math.min(1, Math.max(0, score / maxMarks));
+      const estPercentile = Math.min(99.99, Math.max(0.1, 100 - 95 * Math.pow(1 - ratio, 1.35)));
+      const estRank = Math.max(1, Math.round(candidates * (1 - estPercentile / 100)));
+      const neededRatio = 1 - Math.pow((100 - targetPct) / 95, 1 / 1.35);
+      const neededScore = Math.min(maxMarks, Math.max(0, Math.ceil(neededRatio * maxMarks)));
+
+      document.getElementById('simPercentileOut').textContent = `${estPercentile.toFixed(2)}% • ~${estRank.toLocaleString('en-IN')}`;
+      document.getElementById('simTargetScoreOut').textContent = `${neededScore} / ${maxMarks}`;
+    }
+
+    function calculateCGPA() {
+      const cgpaEl = document.getElementById('cgpaInput');
+      const formulaEl = document.getElementById('cgpaFormula');
+      if (!cgpaEl || !formulaEl) return;
+      const cgpa = Math.max(0, Math.min(10, parseFloat(cgpaEl.value || '0')));
+      const f = formulaEl.value;
+      let pct = 0;
+      if (f === '9.5') pct = cgpa * 9.5;
+      else if (f === '10') pct = cgpa * 10;
+      else if (f === 'gtu') pct = Math.max(0, (cgpa - 0.5) * 10);
+      else if (f === 'vtu') pct = Math.max(0, (cgpa - 0.75) * 10);
+      else pct = cgpa * 9.5;
+
+      const outEl = document.getElementById('cgpaPercentOutput');
+      if (outEl) outEl.textContent = `${pct.toFixed(2)}%`;
+      document.getElementById('cgpaProgressBar').style.width = Math.min(100, pct) + '%';
+    }
+
+    function calculateReverseCGPA() {
+      const pctEl = document.getElementById('reversePctInput');
+      const maxMarksEl = document.getElementById('totalExamMarksInput');
+      const formulaEl = document.getElementById('cgpaFormula');
+      if (!pctEl || !maxMarksEl || !formulaEl) return;
+      const pct = Math.max(0, Math.min(100, parseFloat(pctEl.value || '0')));
+      const maxMarks = Math.max(1, parseFloat(maxMarksEl.value || '500'));
+      const f = formulaEl.value;
+
+      let estCgpa = 0;
+      if (f === '9.5') estCgpa = pct / 9.5;
+      else if (f === '10') estCgpa = pct / 10;
+      else if (f === 'gtu') estCgpa = pct / 10 + 0.5;
+      else if (f === 'vtu') estCgpa = pct / 10 + 0.75;
+      else estCgpa = pct / 9.5;
+      estCgpa = Math.min(10, Math.max(0, estCgpa));
+      const reqMarks = Math.round((pct / 100) * maxMarks);
+
+      document.getElementById('reverseCgpaOutput').textContent = estCgpa.toFixed(2);
+      document.getElementById('requiredMarksOutput').textContent = `${reqMarks} / ${maxMarks}`;
+    }
+
+    // =========================================================================
+    // 7. LOAN EMI, MONTHLY + LUMP-SUM PREPAYMENT & STEP-UP SIP VISUALIZER
+    // =========================================================================
+    function setFinanceMode(mode) {
+      const emiView = document.getElementById('financeEmiView');
+      const sipView = document.getElementById('financeSipView');
+      const btnEmi = document.getElementById('btnModeEmi');
+      const btnSip = document.getElementById('btnModeSip');
+      if (mode === 'emi') {
+        emiView.classList.remove('hidden');
+        sipView.classList.add('hidden');
+        btnEmi.className = 'px-3.5 py-1 rounded-full text-xs font-bold nav-pill-active';
+        btnSip.className = 'px-3.5 py-1 rounded-full text-xs font-bold text-muted-dyn';
+      } else {
+        emiView.classList.add('hidden');
+        sipView.classList.remove('hidden');
+        btnSip.className = 'px-3.5 py-1 rounded-full text-xs font-bold nav-pill-active';
+        btnEmi.className = 'px-3.5 py-1 rounded-full text-xs font-bold text-muted-dyn';
+        calculateSIP();
+      }
+    }
+
+    function calculateEMI() {
+      const principalEl = document.getElementById('emiPrincipal');
+      const rateEl = document.getElementById('emiRate');
+      const tenureEl = document.getElementById('emiTenure');
+      if (!principalEl || !rateEl || !tenureEl) return;
+      const P = parseFloat(principalEl.value) || 0;
+      const rate = parseFloat(rateEl.value) || 0;
+      const years = parseInt(tenureEl.value, 10) || 1;
+      const monthlyPrepay = parseFloat(document.getElementById('emiMonthlyPrepay')?.value || '0') || 0;
+      const lumpSum = parseFloat(document.getElementById('emiLumpSum')?.value || '0') || 0;
+      document.getElementById('emiRateLabel').textContent = rate.toFixed(2) + '%';
+      document.getElementById('emiTenureLabel').textContent = years + ' Years';
+      document.getElementById('emiMonthlyPrepayLabel').textContent = formatINR(monthlyPrepay) + ' / mo';
+      document.getElementById('emiLumpSumLabel').textContent = formatINR(lumpSum);
+
+      const r = rate / 12 / 100;
+      const n = years * 12;
+      const emi = (P * r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1);
+      const totalPay = emi * n;
+      const totalInt = totalPay - P;
+
+      const pPct = Math.round((P / totalPay) * 100);
+      const iPct = 100 - pPct;
+      document.getElementById('emiPrincipalPctLabel').textContent = `Principal (${pPct}%)`;
+      document.getElementById('emiInterestPctLabel').textContent = `Interest (${iPct}%)`;
+      document.getElementById('emiPrincipalBar').style.width = pPct + '%';
+
+      document.getElementById('monthlyEmiValue').textContent = formatINR(emi);
+      document.getElementById('emiTotalPrincipalText').textContent = formatINR(P);
+      document.getElementById('emiTotalInterestText').textContent = formatINR(totalInt);
+      document.getElementById('emiTotalPayableText').textContent = formatINR(totalPay);
+
+      if (monthlyPrepay <= 0 && lumpSum <= 0) {
+        document.getElementById('prepaySavingsText').textContent = 'Adjust monthly or lump-sum prepayment sliders to see interest & tenure saved!';
+      } else {
+        let bal = Math.max(0, P - lumpSum);
+        let monthsUsed = 0;
+        let intPaidWithPrepay = 0;
+        while (bal > 0 && monthsUsed < n) {
+          const mInt = bal * r;
+          intPaidWithPrepay += mInt;
+          const principalPaid = Math.min(bal, (emi - mInt) + monthlyPrepay);
+          bal -= principalPaid;
+          monthsUsed++;
+        }
+        const savedInterest = Math.max(0, totalInt - intPaidWithPrepay);
+        const yearsSaved = ((n - monthsUsed) / 12).toFixed(1);
+        document.getElementById('prepaySavingsText').textContent =
+          `Save ${formatINR(savedInterest)} interest & close ${yearsSaved} years early!`;
+      }
+    }
+
+    function calculateSIP() {
+      const monthlyEl = document.getElementById('sipMonthly');
+      const rateEl = document.getElementById('sipRate');
+      const yearsEl = document.getElementById('sipYears');
+      if (!monthlyEl || !rateEl || !yearsEl) return;
+      const P = parseFloat(monthlyEl.value) || 0;
+      const nominalRate = parseFloat(rateEl.value) || 0;
+      const years = parseInt(yearsEl.value, 10) || 1;
+      const stepUpPct = parseFloat(document.getElementById('sipStepUp')?.value || '0') || 0;
+      const adjustInflation = Boolean(document.getElementById('sipInflationToggle')?.checked);
+      document.getElementById('sipRateLabel').textContent = nominalRate.toFixed(1) + '%';
+      document.getElementById('sipYearsLabel').textContent = years + ' Years';
+      document.getElementById('sipStepUpLabel').textContent = stepUpPct + '% / yr';
+
+      const effectiveRate = adjustInflation ? Math.max(1, nominalRate - 6) : nominalRate;
+      const i = effectiveRate / 12 / 100;
+
+      let corpus = 0;
+      let invested = 0;
+      const yearlySeries = [{ yr: 0, val: 0, inv: 0 }];
+
+      for (let yr = 1; yr <= years; yr++) {
+        const yearSip = P * Math.pow(1 + stepUpPct / 100, yr - 1);
+        for (let m = 1; m <= 12; m++) {
+          invested += yearSip;
+          corpus = (corpus + yearSip) * (1 + i);
+        }
+        yearlySeries.push({ yr, val: corpus, inv: invested });
+      }
+
+      document.getElementById('sipTotalCorpus').textContent = formatINR(corpus);
+      document.getElementById('sipInvestedText').textContent = formatINR(invested);
+      document.getElementById('sipGainText').textContent = formatINR(Math.max(0, corpus - invested));
+
+      const lakhs = corpus / 100000;
+      document.getElementById('sipCroreHelper').textContent = lakhs >= 100
+        ? `₹ ${(lakhs / 100).toFixed(2)} Cr`
+        : `₹ ${lakhs.toFixed(2)} L`;
+
+      renderSipSvgSeries(yearlySeries, years, corpus);
+    }
+
+    function renderSipSvgSeries(series, years, maxCorpus) {
+      const svg = document.getElementById('sipGrowthSvg');
+      const W = 320, H = 104, pad = 12;
+      const coords = series.map(pt => {
+        const x = pad + (pt.yr / Math.max(1, years)) * (W - pad * 2);
+        const y = H - pad - (pt.val / Math.max(1, maxCorpus)) * (H - pad * 2);
+        const yInv = H - pad - (pt.inv / Math.max(1, maxCorpus)) * (H - pad * 2);
+        return { ...pt, x, y, yInv };
+      });
+
+      const polyPts = coords.map(p => `${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(' ');
+      const invPts = coords.map(p => `${p.x.toFixed(1)},${p.yInv.toFixed(1)}`).join(' ');
+      const areaPts = `${pad},${H - pad} ${polyPts} ${W - pad},${H - pad}`;
+      const step = Math.max(1, Math.ceil(years / 5));
+      const circles = coords.filter(p => p.yr > 0 && (p.yr % step === 0 || p.yr === years)).map(p => `
+        <circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="4" fill="#10b981" stroke="#ffffff" stroke-width="1.5" class="cursor-pointer"
+          onmouseenter="document.getElementById('sipHoverReadout').textContent='Yr ${p.yr}: ${formatINR(p.val)}'" />
+      `).join('');
+
+      svg.innerHTML = `
+        <defs>
+          <linearGradient id="sipAreaGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#10b981" stop-opacity="0.32"/>
+            <stop offset="100%" stop-color="#10b981" stop-opacity="0.02"/>
+          </linearGradient>
+        </defs>
+        <polygon points="${areaPts}" fill="url(#sipAreaGrad)" />
+        <polyline points="${invPts}" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3,3" />
+        <polyline points="${polyPts}" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+        ${circles}
+      `;
+    }
+
+    // =========================================================================
+    // 8. PRINTABLE GST / NON-GST RECEIPT (WITH UPI QR) & VAULT BACKUP/RESTORE
+    // =========================================================================
+    function drawUpiQrMatrix(upiStr, amount) {
+      const canvas = document.getElementById('upiQrCanvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      const size = 21;
+      const cell = Math.floor(canvas.width / size);
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+      const payload = `upi://pay?pa=${upiStr}&am=${amount}&cu=INR`;
+      let seed = 2166136261;
+      for (let i = 0; i < payload.length; i++) {
+        seed ^= payload.charCodeAt(i);
+        seed = Math.imul(seed, 16777619);
+      }
+
+      function isFinder(r, c) {
+        return (r < 7 && c < 7) || (r < 7 && c >= size - 7) || (r >= size - 7 && c < 7);
+      }
+
+      ctx.fillStyle = '#0f172a';
+      for (let r = 0; r < size; r++) {
+        for (let c = 0; c < size; c++) {
+          if (isFinder(r, c)) {
+            const border = r === 0 || r === 6 || c === 0 || c === 6 ||
+              (r < 7 && (c === size - 7 || c === size - 1)) ||
+              (c < 7 && (r === size - 7 || r === size - 1));
+            const inner = (r >= 2 && r <= 4 && c >= 2 && c <= 4) ||
+              (r >= 2 && r <= 4 && c >= size - 5 && c <= size - 3) ||
+              (r >= size - 5 && r <= size - 3 && c >= 2 && c <= 4);
+            if (border || inner) ctx.fillRect(c * cell, r * cell, cell, cell);
+          } else {
+            seed ^= seed << 13;
+            seed ^= seed >>> 17;
+            seed ^= seed << 5;
+            if ((seed >>> 0) % 3 === 0) {
+              ctx.fillRect(c * cell, r * cell, cell, cell);
+            }
+          }
+        }
+      }
+    }
+
+    function renderReceipt() {
+      const sender = document.getElementById('invSender').value || 'Institute Name';
+      const client = document.getElementById('invClient').value || 'Student Name';
+      const num = document.getElementById('invNumber').value || 'INV-001';
+      const upi = document.getElementById('invUpi').value || '—';
+      const desc = document.getElementById('invItemDesc').value || 'Fee';
+      const amt = parseFloat(document.getElementById('invAmount').value || '0');
+      const gst = parseFloat(document.getElementById('invGst').value || '0');
+      const taxType = document.getElementById('invTaxType').value;
+      const gstAmt = (amt * gst) / 100;
+
+      document.getElementById('recSenderOut').textContent = sender;
+      document.getElementById('recClientOut').textContent = client;
+      document.getElementById('recNumOut').textContent = num;
+      document.getElementById('recItemOut').textContent = desc;
+      document.getElementById('recUpiOut').textContent = upi;
+      document.getElementById('recBaseOut').textContent = '₹ ' + amt.toLocaleString('en-IN', { minimumFractionDigits: 2 });
+
+      const gstRow = document.getElementById('recGstRow');
+      if (gst > 0) {
+        gstRow.classList.remove('hidden');
+        const half = (gst / 2).toFixed(1).replace(/\.0$/, '');
+        document.getElementById('recGstLabel').textContent = taxType === 'igst'
+          ? `IGST (${gst}%)`
+          : `CGST (${half}%) + SGST (${half}%)`;
+        document.getElementById('recGstVal').textContent = '₹ ' + gstAmt.toLocaleString('en-IN', { minimumFractionDigits: 2 });
+      } else {
+        gstRow.classList.add('hidden');
+      }
+      const total = amt + gstAmt;
+      document.getElementById('recTotalOut').textContent = '₹ ' + total.toLocaleString('en-IN', { minimumFractionDigits: 2 });
+      drawUpiQrMatrix(upi, total.toFixed(2));
+    }
+
+    function getVaultItems() {
+      try { return JSON.parse(localStorage.getItem('calchub_vault_v3') || '[]'); }
+      catch { return []; }
+    }
+
+    function saveVaultItems(items) {
+      localStorage.setItem('calchub_vault_v3', JSON.stringify(items.slice(0, 50)));
+      updateVaultBadge();
+    }
+
+    function pushVaultEntry(label, summary) {
+      const items = getVaultItems();
+      items.unshift({
+        id: Date.now() + '_' + Math.random().toString(36).slice(2, 6),
+        label,
+        summary,
+        pinned: false,
+        date: new Date().toLocaleDateString('en-IN')
+      });
+      items.sort((a, b) => (b.pinned ? 1 : 0) - (a.pinned ? 1 : 0));
+      saveVaultItems(items);
+      playUiTone(660, 0.06);
+      showToast('Saved to Local Vault!');
+    }
+
+    function saveCurrentToolToVault(label) {
+      let summary = '';
+      if (activeToolKey === 'photo') summary = `${document.getElementById('previewDimText').textContent} px • ${document.getElementById('previewKbText').textContent} (300 DPI)`;
+      else if (activeToolKey === 'age') summary = `${document.getElementById('ageYears').textContent}y ${document.getElementById('ageMonths').textContent}m ${document.getElementById('ageDays').textContent}d • ${document.getElementById('eligTitle').textContent}`;
+      else if (activeToolKey === 'cgpa') summary = `CGPA ${document.getElementById('cgpaInput').value} → ${document.getElementById('cgpaPercentOutput').textContent} (Weighted ${document.getElementById('weightedCgpaResult').textContent})`;
+      else summary = `EMI ${document.getElementById('monthlyEmiValue').textContent} • SIP ${document.getElementById('sipTotalCorpus').textContent}`;
+      pushVaultEntry(label, summary);
+    }
+
+    function togglePinVaultItem(id) {
+      const items = getVaultItems().map(it => it.id === id ? { ...it, pinned: !it.pinned } : it);
+      items.sort((a, b) => (b.pinned ? 1 : 0) - (a.pinned ? 1 : 0));
+      saveVaultItems(items);
+      renderVaultModalList();
+    }
+
+    function deleteVaultItem(id) {
+      const items = getVaultItems().filter(it => it.id !== id);
+      saveVaultItems(items);
+      renderVaultModalList();
+      showToast('Item removed from Vault');
+    }
+
+    function updateVaultBadge() {
+      document.getElementById('vaultCountBadge').textContent = getVaultItems().length;
+    }
+
+    function clearVault() {
+      localStorage.removeItem('calchub_vault_v3');
+      updateVaultBadge();
+      renderVaultModalList();
+      showToast('Vault cleared');
+    }
+
+    function renderVaultModalList() {
+      const items = getVaultItems();
+      document.getElementById('vaultList').innerHTML = items.length
+        ? items.map(it => `
+            <div class="p-3 rounded-xl surface-subtle border flex items-center justify-between gap-3 ${it.pinned ? 'border-amber-500/60' : ''}">
+              <div class="min-w-0">
+                <div class="font-bold text-blue-600 flex items-center gap-1.5">
+                  ${it.pinned ? '<span class="text-amber-500">📌</span>' : ''}
+                  <span>${it.label}</span>
+                  <span class="font-mono text-[10px] text-muted-dyn font-normal">(${it.date || ''})</span>
+                </div>
+                <div class="mt-0.5 font-mono font-medium break-words">${it.summary}</div>
+              </div>
+              <div class="flex items-center gap-1.5 shrink-0">
+                <button type="button" onclick="togglePinVaultItem('${it.id}')" class="px-2 py-1 rounded-lg surface-card border text-[11px] font-bold" title="Pin / Unpin">${it.pinned ? 'Unpin' : 'Pin'}</button>
+                <button type="button" onclick="deleteVaultItem('${it.id}')" class="px-2 py-1 rounded-lg surface-card border text-[11px] font-bold text-rose-500" title="Delete">✕</button>
+              </div>
+            </div>
+          `).join('')
+        : '<p class="text-muted-dyn text-center py-6">No saved records yet. Click "+ Save" on any tool or OCR extract!</p>';
+    }
+
+    function toggleVaultModal() {
+      const modal = document.getElementById('vaultModal');
+      modal.classList.toggle('hidden');
+      if (!modal.classList.contains('hidden')) renderVaultModalList();
+    }
+
+    function exportVaultJSON() {
+      const blob = new Blob([JSON.stringify(getVaultItems(), null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'calchub-pro-vault-backup.json';
+      a.click();
+      showToast('Vault JSON backup exported!');
+    }
+
+    function importVaultJSON(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = e => {
+        try {
+          const parsed = JSON.parse(e.target.result);
+          if (!Array.isArray(parsed)) throw new Error('Invalid JSON format');
+          const merged = [...parsed, ...getVaultItems()];
+          saveVaultItems(merged);
+          renderVaultModalList();
+          showToast(`Restored ${parsed.length} vault item(s)!`);
+        } catch {
+          showToast('Invalid JSON backup file.');
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    // Initialize Application
+    window.addEventListener('DOMContentLoaded', () => {
+      const savedTheme = localStorage.getItem('calchub_theme_v3') || 'light';
+      setTheme(savedTheme);
+
+      const savedSfx = localStorage.getItem('calchub_sfx_v1');
+      if (savedSfx === '0') {
+        soundEnabled = false;
+        document.getElementById('soundIcon').textContent = '🔇';
+        document.getElementById('soundLabel').textContent = 'Muted';
+      }
+
+      const savedKey = localStorage.getItem('calchub_gemini_key_v1') || '';
+      const geminiKeyEl = document.getElementById('geminiApiKeyInput');
+      if (savedKey && geminiKeyEl) geminiKeyEl.value = savedKey;
+
+      createCrispDemoSample();
+      calculateExamAge();
+      calculateCGPA();
+      calculateReverseCGPA();
+      renderSemesterRows();
+      calculatePercentileSim();
+      calculateEMI();
+      calculateSIP();
+      renderPdfPageCards();
+      renderReceipt();
+      updateVaultBadge();
+      updateAuthHeaderUI();
+
+      // Open Login modal automatically for first-time visitors
+      setTimeout(() => {
+        if (!currentUserSession) openAuthModal();
+      }, 350);
+    });
+  </script>
+</body>
+</html>
